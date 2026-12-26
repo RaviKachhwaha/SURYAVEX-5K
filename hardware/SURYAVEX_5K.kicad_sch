@@ -1,0 +1,246 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1fe54032-eb85-48c4-939b-9627b576fb54")
+	(paper "A1")
+	(title_block
+		(title "SURYAVEX-5K - 2.5kW Cont / 5kW Burst / 1S-32S BHMS")
+		(date "2026-12-26")
+		(rev "v1.0")
+		(company "Engineered & Design by Ravi Kachhwaha")
+		(comment 1 "Inverter: EGS002 + 12x IRFB4110 + 2.5kVA Pure-Copper LF Tx (<8ms Triac+Relay UPS)")
+		(comment 2 "Solar MPPT: 450V Buck (2x FGH60N60SMD, 2x MUR1560, TLP250H, B1215S-1WR2 +15V, Low-Side ACS712, 8kWp Ready)")
+		(comment 3 "4-Port Multi-Chemistry Hub: Port 1 5kW/263A (M8) + Ports 2-4 >=2kW/103A (M6) + Low-Side FL-2 Shunts")
+		(comment 4 "BHMS & AI: 4x CD74HC4067 + ADS1115 (1S-32S Ready) + 4x HLK-B1212S-2WR3 + PC817 (1k Pull-Down) | 32x 2N2222A + 28x BC327 Level-Shifted Bleed + ESP32-S3 SIMD Edge-AI")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 570 20)
+		(end 820 250)
+		(stroke
+			(width 0.35)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "29b1d197-2bf8-4637-8d38-0d4ac20d5ce2")
+	)
+	(rectangle
+		(start 286.195 265.035)
+		(end 551.195 535.035)
+		(stroke
+			(width 0.35)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "37bde50d-17af-4246-ac78-39b23bf7a20a")
+	)
+	(rectangle
+		(start 20 20)
+		(end 265 250)
+		(stroke
+			(width 0.35)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6d290f3d-b334-4da1-a2ed-c80b2204abc3")
+	)
+	(rectangle
+		(start 570 265)
+		(end 820 535)
+		(stroke
+			(width 0.35)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "799c1cb2-6a07-478a-a933-8f5df200e6d8")
+	)
+	(rectangle
+		(start 286.195 20.035)
+		(end 551.195 250.035)
+		(stroke
+			(width 0.35)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "92cb3dda-e3ec-4e13-9d11-70c323fbcdb1")
+	)
+	(rectangle
+		(start 20 265)
+		(end 265 535)
+		(stroke
+			(width 0.35)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e4d3742a-a5d5-4599-aae0-a57db7b13a30")
+	)
+	(text "SECTION 6: 5kW H-BRIDGE, <8ms UPS & AC METERING"
+		(exclude_from_sim no)
+		(at 574 271 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0045da8b-0312-4128-b265-0e9f26513513")
+	)
+	(text "ESP32-S3-WROOM-1U (DO NOT USE Pins 28-30 PSRAM!) | 2x 0.96in OLED (0x3C/0x3D) | DS3231 | MicroSD | USB HDD | INMP441"
+		(exclude_from_sim no)
+		(at 290.195 32.035 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "06e8f92f-98bf-4a8d-bba6-1c7fb4b63e6d")
+	)
+	(text "GLOBAL POWER NETS (Shortcut P): +PV_HV (450V) | GND_PV | +VBAT_BUS (24V/32V) | GND | +12V_GATE | +5V_HDD | +3V3 | AC_MAINS_L / AC_MAINS_N | AC_OUT_L / AC_OUT_N  ||  ERC RULE: Place power:PWR_FLAG on +VBAT_BUS, GND, +12V_GATE, +5V_HDD & +3V3 in Section 1!"
+		(exclude_from_sim no)
+		(at 20 548 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "189f592c-cb95-4ebf-bdbd-45059eb53e63")
+	)
+	(text "EGS002 + 12x IRFB4110 | 2.5kVA Pure-Cu LF Tx T1 | BTA41-600B (RC Snubber) + MOC3052 600V + K1 30A Relay | 5V ZMPT101B/ZMCT103C | Biased LM393 <10us Trip"
+		(exclude_from_sim no)
+		(at 574 277 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "5b3958c6-e9b3-413a-bbfc-a1d2fa6378f6")
+	)
+	(text "SECTION 5: 4-PORT POWER HUB & 1S-32S BHMS"
+		(exclude_from_sim no)
+		(at 290.195 271.035 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "609726ba-a3da-49e9-b2b8-5545a7ccc6e3")
+	)
+	(text "2x FGH60N60SMD IGBT | 2x MUR1560 | 2x TLP250H | Mornsun B1215S-1WR2 (+15V VGE) | Low-Side ACS712-30A | 4x220k+5.6k 500V Divider | L1 100uH"
+		(exclude_from_sim no)
+		(at 24 277 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "6f0cf727-dd1b-4f0f-bdc8-411d5da5c846")
+	)
+	(text "Blue Pill 72MHz | UART OTA Bridge | 6x 74HC595D (32-Cell Bleed + 12-LED) | BZ1 | NTC1-4 | Fan PWM"
+		(exclude_from_sim no)
+		(at 574 32 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "71d080d1-6f20-4834-87e4-072b17dcc963")
+	)
+	(text "24V Bus Bank (6x 4700uF 35V) | 2x XL4015 5A (+12V_GATE & +5V_HDD) + P6KE36A TVS | MP1584 (+3V3 from +12V_GATE) | PWR_FLAGs"
+		(exclude_from_sim no)
+		(at 24 32 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "7aca7509-a19c-4296-85a6-dd80db281622")
+	)
+	(text "SECTION 4: 450V MPPT-1 SOLAR BUCK (8kWp READY)"
+		(exclude_from_sim no)
+		(at 24 271 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "85fcddd8-a66d-48eb-a8af-5a4ab669ff26")
+	)
+	(text "SECTION 1: POWER & AUX RAILS"
+		(exclude_from_sim no)
+		(at 24 26 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ba31591b-3e2b-4bf0-9f65-e2389b1a2a9e")
+	)
+	(text "Port1 M8 (5kW/263A, 6x IRFB4110) | Ports 2-4 M6 (>=2kW/103A, 12x IRFB4110) | Low-Side FL-2 Shunts + 4x INA226 | ADS1115 + 4x CD74HC4067 | 4x HLK-B1212S-2WR3 + PC817 (1k Pull-Down) | \n\n32x 2N2222A + 28x BC327 Level-Shifted Bleed"
+		(exclude_from_sim no)
+		(at 290.195 277.035 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "c5d9a596-7987-4bdd-ae63-26e27cd0fdfe")
+	)
+	(text "SECTION 2: ESP32-S3 EDGE-AI, DUAL OLED & STORAGE"
+		(exclude_from_sim no)
+		(at 290.195 26.035 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "d3f315f1-300a-441e-af77-f8744695da14")
+	)
+	(text "SECTION 3: STM32F103C8T6 CORE & CONTROL"
+		(exclude_from_sim no)
+		(at 574 26 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "dcc95a1f-0643-4172-bfc1-2254f5e7e9c2")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
