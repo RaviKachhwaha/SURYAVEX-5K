@@ -1,16 +1,150 @@
-ERC report (2026-12-26T21:48:00, Encoding UTF8)
+ERC report (2026-12-27T18:43:45, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(332.74 mm, 212.09 mm): Symbol U_RTC1 Pin 14 [VBAT, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(397.51 mm, 95.25 mm): Symbol U1 Pin 9 [IO16, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(407.67 mm, 120.65 mm): Symbol U1 Pin 15 [IO3, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(410.21 mm, 120.65 mm): Symbol U1 Pin 16 [IO46, Unspecified, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(415.29 mm, 208.28 mm): Symbol J_SD1 Pin 5 [CLK, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(425.45 mm, 120.65 mm): Symbol U1 Pin 22 [IO14, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(427.99 mm, 120.65 mm): Symbol U1 Pin 23 [IO21, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(430.53 mm, 120.65 mm): Symbol U1 Pin 24 [IO47, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(433.07 mm, 120.65 mm): Symbol U1 Pin 25 [IO48, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(435.61 mm, 120.65 mm): Symbol U1 Pin 26 [IO45, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(445.77 mm, 87.63 mm): Symbol U1 Pin 35 [IO42, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(445.77 mm, 90.17 mm): Symbol U1 Pin 34 [IO41, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(445.77 mm, 92.71 mm): Symbol U1 Pin 33 [IO40, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(445.77 mm, 95.25 mm): Symbol U1 Pin 32 [IO39, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(445.77 mm, 97.79 mm): Symbol U1 Pin 31 [IO38, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(445.77 mm, 100.33 mm): Symbol U1 Pin 30 [IO37, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(445.77 mm, 102.87 mm): Symbol U1 Pin 29 [IO36, Unspecified, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(445.77 mm, 105.41 mm): Symbol U1 Pin 28 [IO35, Unspecified, Line]
 [footprint_link_issues]: The current configuration does not include the footprint library 'MP1584EN-LF-Z'
     ; warning
     @(128.27 mm, 170.18 mm): Symbol PS2 [MP1584EN-LF-Z]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(373.38 mm, 97.79 mm): Label 'UART_ESP_TX_TO_STM_RX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(373.38 mm, 100.33 mm): Label 'UART_STM_TX_TO_ESP_RX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(382.27 mm, 90.17 mm): Label 'STM_BOOT0_CTRL'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(382.27 mm, 92.71 mm): Label 'STM_NRST_CTRL'
 [multiple_net_names]: Both  and +3V3 are attached to the same items;  will be used in the netlist
     ; warning
     @(172.72 mm, 153.67 mm): Label ''
-    @(251.46 mm, 40.64 mm): Label '+3V3'
+    @(388.62 mm, 200.66 mm): Label '+3V3'
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(397.51 mm, 80.01 mm): Symbol U1 Pin 3 [EN, Unspecified, Line]
+    @(367.03 mm, 80.01 mm): Symbol R_EN1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(397.51 mm, 82.55 mm): Symbol U1 Pin 4 [IO4, Unspecified, Line]
+    @(510.54 mm, 151.13 mm): Symbol MIC1 Pin 4 [Pin_4, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(397.51 mm, 85.09 mm): Symbol U1 Pin 5 [IO5, Unspecified, Line]
+    @(510.54 mm, 153.67 mm): Symbol MIC1 Pin 5 [Pin_5, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(397.51 mm, 87.63 mm): Symbol U1 Pin 6 [IO6, Unspecified, Line]
+    @(365.76 mm, 100.33 mm): Symbol R_MIC1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(397.51 mm, 102.87 mm): Symbol U1 Pin 12 [IO8, Unspecified, Line]
+    @(383.54 mm, 102.87 mm): Symbol R_PU1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(397.51 mm, 105.41 mm): Symbol U1 Pin 13 [IO19, Unspecified, Line]
+    @(501.65 mm, 212.09 mm): Symbol J_USB1 Pin 2 [D1-, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(397.51 mm, 107.95 mm): Symbol U1 Pin 14 [IO20, Unspecified, Line]
+    @(501.65 mm, 209.55 mm): Symbol J_USB1 Pin 3 [D1+, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(412.75 mm, 120.65 mm): Symbol U1 Pin 17 [IO9, Unspecified, Line]
+    @(412.75 mm, 140.97 mm): Symbol R_PU2 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(415.29 mm, 120.65 mm): Symbol U1 Pin 18 [IO10, Unspecified, Line]
+    @(415.29 mm, 200.66 mm): Symbol J_SD1 Pin 2 [DAT3/CD, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Input are connected
+    ; warning
+    @(417.83 mm, 120.65 mm): Symbol U1 Pin 19 [IO11, Unspecified, Line]
+    @(415.29 mm, 203.20 mm): Symbol J_SD1 Pin 3 [CMD, Input, Line]
+[pin_to_pin]: Pins of type Unspecified and Input are connected
+    ; warning
+    @(420.37 mm, 120.65 mm): Symbol U1 Pin 20 [IO12, Unspecified, Line]
+    @(415.29 mm, 208.28 mm): Symbol J_SD1 Pin 5 [CLK, Input, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(422.91 mm, 120.65 mm): Symbol U1 Pin 21 [IO13, Unspecified, Line]
+    @(415.29 mm, 213.36 mm): Symbol J_SD1 Pin 7 [DAT0, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(445.77 mm, 77.47 mm): Symbol U1 Pin 39 [IO1, Unspecified, Line]
+    @(466.09 mm, 71.12 mm): Symbol R_NTC3 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(445.77 mm, 80.01 mm): Symbol U1 Pin 38 [IO2, Unspecified, Line]
+    @(462.28 mm, 80.01 mm): Symbol R_NTC4 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(445.77 mm, 82.55 mm): Symbol U1 Pin 37 [TXD0, Unspecified, Line]
+    @(468.63 mm, 82.55 mm): Symbol J_PROG1 Pin 4 [Pin_4, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(445.77 mm, 85.09 mm): Symbol U1 Pin 36 [RXD0, Unspecified, Line]
+    @(468.63 mm, 85.09 mm): Symbol J_PROG1 Pin 3 [Pin_3, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(445.77 mm, 107.95 mm): Symbol U1 Pin 27 [IO0, Unspecified, Line]
+    @(445.77 mm, 109.22 mm): Symbol R_BOOT1 Pin 2 [Passive, Line]
 
- ** ERC messages: 2  Errors 0  Warnings 2
+ ** ERC messages: 41  Errors 18  Warnings 23
 
  ** Ignored checks:
     - Global label only appears once in the schematic
