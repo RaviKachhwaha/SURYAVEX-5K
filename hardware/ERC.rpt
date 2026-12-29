@@ -1,4 +1,4 @@
-ERC report (2026-12-29T15:34:33, Encoding UTF8)
+ERC report (2026-12-29T19:54:17, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -342,6 +342,10 @@ Report includes: Errors, Warnings
     ; warning
     @(5400 mils, 20600 mils): Symbol PS8 Pin 4 [+Vo, Unspecified, Line]
     @(4350 mils, 20800 mils): Symbol C44 Pin 1 [Passive, Line]
+[multiple_net_names]: Both  and +3V3 are attached to the same items;  will be used in the netlist
+    ; warning
+    @(12800 mils, 2400 mils): Label ''
+    @(8600 mils, 3250 mils): Label '+3V3'
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
     @(8900 mils, 16550 mils): Symbol U29 Pin 1 [AN, Unspecified, Line]
@@ -412,10 +416,6 @@ Report includes: Errors, Warnings
     ; warning
     @(9800 mils, 20200 mils): Symbol U32 Pin 3 [EM, Unspecified, Line]
     @(9350 mils, 15950 mils): Symbol R_GP4 Pin 2 [Passive, Line]
-[multiple_net_names]: Both  and +3V3 are attached to the same items;  will be used in the netlist
-    ; warning
-    @(4750 mils, 7100 mils): Label ''
-    @(9900 mils, 7850 mils): Label '+3V3'
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
     @(10300 mils, 3150 mils): Symbol U1 Pin 3 [EN, Unspecified, Line]
@@ -716,9 +716,6 @@ Report includes: Errors, Warnings
     ; warning
     @(19350 mils, 7850 mils): Symbol U6 Pin 8 [GND, Unspecified, Line]
     @(19050 mils, 7950 mils): Symbol #PWR078 Pin 1 [Power input, Line]
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(19500 mils, 3950 mils): Label 'UPS_TRIAC_TRIG'
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
     @(20350 mils, 7150 mils): Symbol U6 Pin 16 [VCC, Unspecified, Line]
@@ -779,12 +776,6 @@ Report includes: Errors, Warnings
     ; warning
     @(22800 mils, 9500 mils): Symbol U7 Pin 8 [GND, Unspecified, Line]
     @(22500 mils, 9600 mils): Symbol #PWR079 Pin 1 [Power input, Line]
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(23100 mils, 3950 mils): Label 'AC_CURR_SENSE'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(23100 mils, 4050 mils): Label 'AC_VOLT_SENSE'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(23100 mils, 6700 mils): Label 'PRECHG_EN'
@@ -868,6 +859,150 @@ Report includes: Errors, Warnings
     ; warning
     @(24750 mils, 6700 mils): Symbol U8 Pin 10 [~{SRCLR}, Unspecified, Line]
     @(24750 mils, 6100 mils): Symbol U8 Pin 16 [VCC, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25350 mils, 15050 mils): Symbol Q1 Pin 1 [G, Unspecified, Line]
+    @(25350 mils, 15150 mils): Symbol D_G1 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25350 mils, 15950 mils): Symbol Q2 Pin 1 [G, Unspecified, Line]
+    @(25350 mils, 16050 mils): Symbol D_G2 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25350 mils, 16900 mils): Symbol Q3 Pin 1 [G, Unspecified, Line]
+    @(25350 mils, 17000 mils): Symbol D_G3 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25350 mils, 17800 mils): Symbol Q4 Pin 1 [G, Unspecified, Line]
+    @(25350 mils, 17900 mils): Symbol D_G4 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25350 mils, 18700 mils): Symbol Q5 Pin 1 [G, Unspecified, Line]
+    @(25350 mils, 18800 mils): Symbol D_G5 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25350 mils, 19600 mils): Symbol Q6 Pin 1 [G, Unspecified, Line]
+    @(25350 mils, 19700 mils): Symbol D_G6 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25350 mils, 20500 mils): Symbol Q7 Pin 1 [G, Unspecified, Line]
+    @(25350 mils, 20600 mils): Symbol D_G7 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(25650 mils, 14850 mils): Symbol Q1 Pin 2 [D, Unspecified, Line]
+    @(25650 mils, 15750 mils): Symbol Q2 Pin 2 [D, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25650 mils, 15250 mils): Symbol Q1 Pin 3 [S, Unspecified, Line]
+    @(25650 mils, 15300 mils): Symbol D_Z1 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(25650 mils, 15750 mils): Symbol Q2 Pin 2 [D, Unspecified, Line]
+    @(25650 mils, 16700 mils): Symbol Q3 Pin 2 [D, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25650 mils, 16150 mils): Symbol Q2 Pin 3 [S, Unspecified, Line]
+    @(25650 mils, 16250 mils): Symbol D_Z2 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(25650 mils, 16700 mils): Symbol Q3 Pin 2 [D, Unspecified, Line]
+    @(27450 mils, 15750 mils): Symbol Q9 Pin 2 [D, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25650 mils, 17100 mils): Symbol Q3 Pin 3 [S, Unspecified, Line]
+    @(25650 mils, 17200 mils): Symbol D_Z3 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25650 mils, 17600 mils): Symbol Q4 Pin 2 [D, Unspecified, Line]
+    @(25650 mils, 17400 mils): Symbol R_GS3 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(25650 mils, 18000 mils): Symbol Q4 Pin 3 [S, Unspecified, Line]
+    @(25750 mils, 18000 mils): Symbol #PWR0204 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(25650 mils, 18500 mils): Symbol Q5 Pin 2 [D, Unspecified, Line]
+    @(25650 mils, 19400 mils): Symbol Q6 Pin 2 [D, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(25650 mils, 18900 mils): Symbol Q5 Pin 3 [S, Unspecified, Line]
+    @(25750 mils, 18900 mils): Symbol #PWR0205 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25650 mils, 19400 mils): Symbol Q6 Pin 2 [D, Unspecified, Line]
+    @(25650 mils, 17400 mils): Symbol R_GS3 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(25650 mils, 19800 mils): Symbol Q6 Pin 3 [S, Unspecified, Line]
+    @(25750 mils, 19800 mils): Symbol #PWR0206 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(25650 mils, 20300 mils): Symbol Q7 Pin 2 [D, Unspecified, Line]
+    @(27450 mils, 15750 mils): Symbol Q9 Pin 2 [D, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(25650 mils, 20700 mils): Symbol Q7 Pin 3 [S, Unspecified, Line]
+    @(25650 mils, 20800 mils): Symbol D_Z7 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27150 mils, 15050 mils): Symbol Q8 Pin 1 [G, Unspecified, Line]
+    @(27150 mils, 15150 mils): Symbol D_G8 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27150 mils, 15950 mils): Symbol Q9 Pin 1 [G, Unspecified, Line]
+    @(27150 mils, 16050 mils): Symbol D_G9 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27150 mils, 16900 mils): Symbol Q10 Pin 1 [G, Unspecified, Line]
+    @(27150 mils, 17000 mils): Symbol D_G10 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27150 mils, 17800 mils): Symbol Q11 Pin 1 [G, Unspecified, Line]
+    @(27150 mils, 17900 mils): Symbol D_G11 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27150 mils, 18700 mils): Symbol Q12 Pin 1 [G, Unspecified, Line]
+    @(27150 mils, 18800 mils): Symbol D_G12 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(27450 mils, 14850 mils): Symbol Q8 Pin 2 [D, Unspecified, Line]
+    @(27450 mils, 15750 mils): Symbol Q9 Pin 2 [D, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27450 mils, 15250 mils): Symbol Q8 Pin 3 [S, Unspecified, Line]
+    @(27450 mils, 15350 mils): Symbol D_Z8 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27450 mils, 15750 mils): Symbol Q9 Pin 2 [D, Unspecified, Line]
+    @(27650 mils, 9500 mils): Symbol L1 Pin 2 [2, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27450 mils, 16150 mils): Symbol Q9 Pin 3 [S, Unspecified, Line]
+    @(27450 mils, 16250 mils): Symbol D_Z9 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27450 mils, 16700 mils): Symbol Q10 Pin 2 [D, Unspecified, Line]
+    @(27450 mils, 16450 mils): Symbol R_GS9 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(27450 mils, 17100 mils): Symbol Q10 Pin 3 [S, Unspecified, Line]
+    @(27550 mils, 17100 mils): Symbol #PWR0207 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(27450 mils, 17600 mils): Symbol Q11 Pin 2 [D, Unspecified, Line]
+    @(27450 mils, 18500 mils): Symbol Q12 Pin 2 [D, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(27450 mils, 18000 mils): Symbol Q11 Pin 3 [S, Unspecified, Line]
+    @(27550 mils, 18000 mils): Symbol #PWR0208 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(27450 mils, 18500 mils): Symbol Q12 Pin 2 [D, Unspecified, Line]
+    @(27450 mils, 16450 mils): Symbol R_GS9 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(27450 mils, 18900 mils): Symbol Q12 Pin 3 [S, Unspecified, Line]
+    @(27550 mils, 18900 mils): Symbol #PWR0209 Pin 1 [Power input, Line]
 [pin_to_pin]: Pins of type Unspecified and Unspecified are connected
     ; warning
     @(27650 mils, 7850 mils): Symbol D9 Pin 1 [K, Unspecified, Line]
@@ -886,6 +1021,10 @@ Report includes: Errors, Warnings
     @(28500 mils, 8100 mils): Symbol #PWR0109 Pin 1 [Power input, Line]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
+    @(28450 mils, 12150 mils): Symbol TR1 Pin 2 [T2, Unspecified, Line]
+    @(28500 mils, 11700 mils): Symbol C_SNB2 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
     @(28650 mils, 5900 mils): Symbol U12 Pin 2 [AN, Unspecified, Line]
     @(28350 mils, 5900 mils): Symbol R_GD1 Pin 2 [Passive, Line]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
@@ -900,6 +1039,22 @@ Report includes: Errors, Warnings
     ; warning
     @(28650 mils, 7100 mils): Symbol U13 Pin 3 [CAT, Unspecified, Line]
     @(27700 mils, 6350 mils): Symbol Q_D9 Pin 3 [C, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(28800 mils, 12350 mils): Symbol TR1 Pin 3 [G, Unspecified, Line]
+    @(28950 mils, 12450 mils): Symbol R_TR2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(28800 mils, 15900 mils): Symbol U25 Pin 1 [AN, Unspecified, Line]
+    @(28450 mils, 15900 mils): Symbol R_ZCD_HV2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(28800 mils, 16100 mils): Symbol U25 Pin 2 [CAT, Unspecified, Line]
+    @(28450 mils, 16250 mils): Symbol D_ZCD1 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(28900 mils, 12150 mils): Symbol TR1 Pin 1 [T1, Unspecified, Line]
+    @(28950 mils, 12150 mils): Symbol R_TR2 Pin 1 [Passive, Line]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
     @(29650 mils, 5800 mils): Symbol U12 Pin 8 [VCC, Unspecified, Line]
@@ -924,6 +1079,33 @@ Report includes: Errors, Warnings
     ; warning
     @(29650 mils, 7200 mils): Symbol U13 Pin 5 [GND, Unspecified, Line]
     @(30550 mils, 7200 mils): Symbol C23 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(29700 mils, 15900 mils): Symbol U25 Pin 4 [COL, Unspecified, Line]
+    @(23200 mils, 3150 mils): Symbol R_ZCD1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(29700 mils, 16100 mils): Symbol U25 Pin 3 [EM, Unspecified, Line]
+    @(29800 mils, 16150 mils): Symbol #PWR0216 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(30000 mils, 11700 mils): Symbol U10 Pin 4 [MA, Unspecified, Line]
+    @(28950 mils, 12450 mils): Symbol R_TR2 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(30000 mils, 12200 mils): Symbol U10 Pin 6 [MA, Unspecified, Line]
+    @(30000 mils, 12200 mils): Symbol R_TR1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(30200 mils, 13150 mils): Symbol K1 Pin 3 [3, Unspecified, Line]
+    @(29750 mils, 13250 mils): Symbol D32 Pin 1 [K, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(30200 mils, 13650 mils): Symbol K1 Pin 4 [4, Unspecified, Line]
+    @(29750 mils, 13550 mils): Symbol D32 Pin 2 [A, Passive, Line]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(30750 mils, 16750 mils): Label 'J_BN1'
 [pin_to_pin]: Pins of type Unspecified and Power input are connected
     ; warning
     @(30900 mils, 2050 mils): Symbol PS1 Pin 1 [-Vin, Unspecified, Line]
@@ -940,8 +1122,24 @@ Report includes: Errors, Warnings
     ; warning
     @(30900 mils, 2350 mils): Symbol PS1 Pin 4 [+Vout, Unspecified, Line]
     @(30100 mils, 2450 mils): Symbol C36 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(30900 mils, 13600 mils): Symbol K1 Pin 2 [2, Unspecified, Line]
+    @(30000 mils, 12500 mils): Symbol R_TR1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(31000 mils, 12000 mils): Symbol U10 Pin 2 [C, Unspecified, Line]
+    @(31500 mils, 12000 mils): Symbol Q_D2 Pin 3 [C, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(31000 mils, 12200 mils): Symbol U10 Pin 1 [A, Unspecified, Line]
+    @(31000 mils, 12200 mils): Symbol R_MOC1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(31000 mils, 13400 mils): Symbol K1 Pin 5 [5, Unspecified, Line]
+    @(29050 mils, 12000 mils): Symbol R_SNB3 Pin 2 [Passive, Line]
 
- ** ERC messages: 241  Errors 19  Warnings 222
+ ** ERC messages: 290  Errors 19  Warnings 271
 
  ** Ignored checks:
     - Global label only appears once in the schematic
