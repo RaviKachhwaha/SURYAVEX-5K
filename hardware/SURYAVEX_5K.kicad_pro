@@ -636,12 +636,90 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PACKAGE",
+          "name": "PACKAGE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part",
+          "name": "LCSC Part",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -686,7 +764,7 @@
         "uuid": "d31e3454-2ac3-4378-8dc4-5530e996359b"
       }
     ],
-    "used_designators": "C_IN4_2,DISP2,#FLG1-6,R1-3,R62-64,R66-69,R_MOC2,L_BUCK3-4,#PWR1-232,J_M2_9,J_M2_17,C1-12,C16-21,C23,C36,C38-44,C_IN3-4,Q1-12,Q14,Q16-33,C_IN3_2,C_OUT3-4,R_SD2-3,C_VC3-4,U1-8,U13,U16-18,U20,U30-32,D_BUCK3-4,J_M3_9,J_M3_17,R_PS6-9,R_FB4_1-2,D_TVS1,D1,D10,D32,D35,PS3-4,PS6-8,R_FB3_1-2,C_IN2_3,C_COMP3,NTC4,J_BP2-5,C_BST3,C_BST12,R_BUS2-3,R_EN3,R_NTC2,R_NTC4-5,J1-2,R_FREQ3,C_ACS2,R_COMP3,J_PV_POS2,J_M1_9,J_M1_17,R_GD2,J_BAL2-4,R_FB2_2,L1,C_OUT2_2,C_NTC2,R_BOOT2-4,D_Z2-12,D_Z14,R_PU2-5,BZ1,C_AIN1-4,R_SH12-14,R_SH23-24,R_SH33-34,SW1-4,BT1,R_ZCD2,R_ACS2,R_QD2,R_QD6-9,R_PD2-6,R_FAN2,C_BUS2,Q_D2,Q_D4-8,Q_D11,J_NTC2,J_SH2-4,R_LED2-12,R_PRE2-4,J_TX2,LED2-12,D_GD2,R_OPT2-5,H1,R_GP2-4,D_ZP2-4,J_BN2-4,C_INA2-8,C_SH2-5,R_G2-12,R_G16-32,C_ADS2,C_MUX2-4,J_M1_6_U21-23,R_TOP2-32,R_BOT2-33,R_BB2-32,R_DRV2-28,Q_B2-32,R_BAL2-32,Q_P2-28,R_PU_B2-28,R_IFB2,C_EGS1-3,D_G2-12,R_GS2-12,R_SNB2,RLY1,R_TR2-3,R_ACV2-3,R_ACI4,R_CMP2-4,R_ZCD_HV2,D_4G2,R_4G_TX2,C_4G2",
+    "used_designators": "C_IN4_2,DISP2,#FLG1-6,R1-3,R62-64,R66-69,R_MOC2,L_BUCK3-4,#PWR1-232,J_M2_9,J_M2_17,C1-12,C16-21,C23,C34,C36,C38-44,C_IN3-4,Q1-12,Q14,Q16-33,C_IN3_2,C_OUT3-4,R_SD2-3,C_VC3-4,U1-8,U13,U16-18,U20,U30-32,D_BUCK3-4,J_M3_9,J_M3_17,R_PS6-9,R_FB4_1-2,D_TVS1,D1,D10,D32,D35,PS3-4,PS6-8,R_FB3_1-2,C_IN2_3,C_COMP3,NTC4,J_BP2-5,C_BST3,C_BST12,R_BUS2-3,R_EN3,R_NTC2,R_NTC4-5,J1-2,J19,R_FREQ3,C_ACS2,R_COMP3,J_PV_POS2,J_M1_9,J_M1_17,R_GD2,J_BAL2-4,R_FB2_2,L1,C_OUT2_2,C_NTC2,R_BOOT2-4,D_Z2-12,D_Z14,R_PU2-5,BZ1,C_AIN1-4,R_SH12-14,R_SH23-24,R_SH33-34,SW1-4,BT1,R_ZCD2,R_ACS2,R_QD2,R_QD6-9,R_PD2-6,R_FAN2,C_BUS2,Q_D2,Q_D4-8,Q_D11,J_NTC2,J_SH2-4,R_LED2-12,R_PRE2-4,J_TX2,LED2-12,D_GD2,R_OPT2-5,H1,R_GP2-4,D_ZP2-4,J_BN2-4,C_INA2-8,C_SH2-5,R_G2-12,R_G16-32,C_ADS2,C_MUX2-4,J_M1_6_U21-23,R_TOP2-32,R_BOT2-33,R_BB2-32,R_DRV2-28,Q_B2-32,R_BAL2-32,Q_P2-28,R_PU_B2-28,R_IFB2,C_EGS1-3,D_G2-12,R_GS2-12,R_SNB2,RLY1,R_TR2-3,R_ACV2-3,R_ACI4,R_CMP2-4,R_ZCD_HV2,D_4G2,R_4G_TX2,C_4G2",
     "variants": []
   },
   "sheets": [

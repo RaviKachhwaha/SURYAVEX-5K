@@ -8753,249 +8753,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_BJT:BC327"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BC327"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BC327-D.PDF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "PNP"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=C 2=B 3=E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "PNP Transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO?92*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BC327_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 -1.778) (xy 1.778 -2.286) (xy 1.27 -1.27) (xy 2.286 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "BC327_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_BJT:PN2222A"
 			(pin_names
 				(offset 0)
@@ -9182,6 +8939,235 @@
 						(type outline)
 					)
 				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_BJT:Q_PNP_EBC"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_PNP_EBC"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PNP transistor, emitter/base/collector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "PNP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=E 2=B 3=C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BJT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_PNP_EBC_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.778) (xy 1.778 -2.286) (xy 1.27 -1.27) (xy 2.286 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "Q_PNP_EBC_1_1"
 				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
@@ -14076,22 +14062,10 @@
 		(uuid "19117e76-5183-46e4-ae1f-cb7c908b667b")
 	)
 	(junction
-		(at 106.68 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "19517ca6-5071-47fa-9220-afb5a21c3534")
-	)
-	(junction
 		(at 722.63 403.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1edccece-759b-4900-8c57-967d84c5d70c")
-	)
-	(junction
-		(at 106.68 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f6efb79-c257-4dff-844b-6879685051ff")
 	)
 	(junction
 		(at 697.23 457.2)
@@ -14382,12 +14356,6 @@
 		(uuid "452509f9-eb05-412b-82a0-3d9a9a0c5bc4")
 	)
 	(junction
-		(at 110.49 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46138027-8a87-4f3c-9cce-19d68dca46bd")
-	)
-	(junction
 		(at 765.81 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14410,12 +14378,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a084471-078d-40f6-ba0f-23e4fc9d5fb3")
-	)
-	(junction
-		(at 115.57 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4b8d191f-f6ec-4277-a3e0-9418496a4ed6")
 	)
 	(junction
 		(at 561.34 421.64)
@@ -14568,22 +14530,10 @@
 		(uuid "65351ae2-ad96-4531-a53a-b4414c33e1f9")
 	)
 	(junction
-		(at 71.12 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "65f94d95-3cb9-4199-8509-e8ba7d2f822a")
-	)
-	(junction
 		(at 100.33 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6750fa94-3bf5-41c5-8cc2-aef6d16fa006")
-	)
-	(junction
-		(at 74.93 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "67db3801-a0da-4796-9d08-9991baf2e7f6")
 	)
 	(junction
 		(at 561.34 379.73)
@@ -14602,12 +14552,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "69c54c48-1b69-4b8e-9f96-68f869468b90")
-	)
-	(junction
-		(at 66.04 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "69fc725d-748b-489f-87dd-df06c236270a")
 	)
 	(junction
 		(at 91.44 186.69)
@@ -15102,6 +15046,12 @@
 		(uuid "a65bf88b-745e-4631-b219-721a9f90b7a4")
 	)
 	(junction
+		(at 102.87 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a727dbb7-0d2f-49e1-b274-b4d020281a7d")
+	)
+	(junction
 		(at 643.89 382.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15250,12 +15200,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "babeebca-4cdd-4229-b5be-b5babab3dbd6")
-	)
-	(junction
-		(at 127 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb58fbd9-2274-4bfb-937a-125d591a5c0f")
 	)
 	(junction
 		(at 48.26 463.55)
@@ -15809,6 +15753,12 @@
 		(color 0 0 0 0)
 		(uuid "ff918ed6-d979-4e18-8abc-b24fa5308d68")
 	)
+	(junction
+		(at 111.76 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffb30b9a-f708-4a24-bf60-7f5f2a86868e")
+	)
 	(no_connect
 		(at 570.23 115.57)
 		(uuid "0eb07679-7c06-490c-9a88-50819d76b760")
@@ -15890,11 +15840,11 @@
 		(uuid "86072136-2d3c-406a-be57-f7c7d22c1895")
 	)
 	(no_connect
-		(at 374.65 46.99)
+		(at 374.65 43.18)
 		(uuid "87998a19-6623-45f3-ba84-a42cd2160417")
 	)
 	(no_connect
-		(at 374.65 49.53)
+		(at 374.65 45.72)
 		(uuid "8b569a70-28b7-406e-b504-cedf36f156a6")
 	)
 	(no_connect
@@ -17979,26 +17929,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 54.61) (xy 129.54 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "184dcd56-fadf-4f5c-b0fc-ac531ba59bef")
-	)
-	(wire
-		(pts
-			(xy 71.12 76.2) (xy 74.93 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "187a5a6b-4e78-4dd4-8fcd-aae157f9d386")
-	)
-	(wire
-		(pts
 			(xy 53.34 163.83) (xy 53.34 171.45)
 		)
 		(stroke
@@ -18046,16 +17976,6 @@
 			(type default)
 		)
 		(uuid "18bf0cff-86fe-4edf-bee4-38f8af419b7c")
-	)
-	(wire
-		(pts
-			(xy 110.49 68.58) (xy 110.49 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18f29b9e-aa1c-4b21-b939-3ec136d843c1")
 	)
 	(wire
 		(pts
@@ -18229,6 +18149,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 92.71) (xy 119.38 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aa6cf35-cb4a-4a73-93e7-760e7fd81ad4")
+	)
+	(wire
+		(pts
 			(xy 784.86 388.62) (xy 795.02 388.62)
 		)
 		(stroke
@@ -18279,16 +18209,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 85.09) (xy 86.36 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b97224a-bd38-4591-8c63-804b6eef82e9")
-	)
-	(wire
-		(pts
 			(xy 490.22 120.65) (xy 490.22 115.57)
 		)
 		(stroke
@@ -18316,16 +18236,6 @@
 			(type default)
 		)
 		(uuid "1be97f0c-35a0-45b3-9b63-840e68a5ae1c")
-	)
-	(wire
-		(pts
-			(xy 129.54 52.07) (xy 132.08 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bfc8932-96e8-46b6-be8f-b9faaf7c039c")
 	)
 	(wire
 		(pts
@@ -18889,16 +18799,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 87.63) (xy 134.62 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21eb0aa2-958c-44f0-a81c-abf61560ca83")
-	)
-	(wire
-		(pts
 			(xy 487.68 153.67) (xy 487.68 148.59)
 		)
 		(stroke
@@ -19016,16 +18916,6 @@
 			(type default)
 		)
 		(uuid "23a8a466-045b-4f75-9d41-93674680071c")
-	)
-	(wire
-		(pts
-			(xy 86.36 78.74) (xy 86.36 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23eb0812-b1f0-459c-9530-a593e55dfc6d")
 	)
 	(wire
 		(pts
@@ -19989,16 +19879,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 68.58) (xy 115.57 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3048f8ad-ab8e-459f-86eb-7430406ae2ec")
-	)
-	(wire
-		(pts
 			(xy 195.58 356.87) (xy 208.28 356.87)
 		)
 		(stroke
@@ -20229,6 +20109,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 85.09) (xy 102.87 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33fae2c5-4486-4f5b-9b58-55e11c130efa")
+	)
+	(wire
+		(pts
 			(xy 598.17 461.01) (xy 603.25 461.01)
 		)
 		(stroke
@@ -20379,7 +20269,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 39.37) (xy 374.65 39.37)
+			(xy 365.76 35.56) (xy 374.65 35.56)
 		)
 		(stroke
 			(width 0)
@@ -21279,6 +21169,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 73.66) (xy 116.84 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4340425c-a16c-4611-b7ba-9263cc3da3a7")
+	)
+	(wire
+		(pts
 			(xy 110.49 481.33) (xy 110.49 482.6)
 		)
 		(stroke
@@ -21366,16 +21266,6 @@
 			(type default)
 		)
 		(uuid "44cfdffb-4521-47b2-863f-64463a5c34ad")
-	)
-	(wire
-		(pts
-			(xy 127 54.61) (xy 127 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44d67b02-6120-453f-95a4-520a84766d1e")
 	)
 	(wire
 		(pts
@@ -21576,16 +21466,6 @@
 			(type default)
 		)
 		(uuid "47b1850a-ced7-4e44-a91a-e7e74dbdf78e")
-	)
-	(wire
-		(pts
-			(xy 114.3 76.2) (xy 115.57 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47b305bc-af0a-4a0f-8b98-43d02d3f0b28")
 	)
 	(wire
 		(pts
@@ -22316,16 +22196,6 @@
 			(type default)
 		)
 		(uuid "50c19a3a-71ea-4578-a376-5d86c7893b9c")
-	)
-	(wire
-		(pts
-			(xy 92.71 88.9) (xy 92.71 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50c421e8-e078-4f55-85f1-1c7c9da878c7")
 	)
 	(wire
 		(pts
@@ -23419,7 +23289,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 44.45) (xy 374.65 44.45)
+			(xy 365.76 40.64) (xy 374.65 40.64)
 		)
 		(stroke
 			(width 0)
@@ -23576,16 +23446,6 @@
 			(type default)
 		)
 		(uuid "614b086d-03b2-4caa-a420-9d1b60e0bee5")
-	)
-	(wire
-		(pts
-			(xy 71.12 78.74) (xy 71.12 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "615d3032-f578-4977-97c8-349401d2561f")
 	)
 	(wire
 		(pts
@@ -23799,16 +23659,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 54.61) (xy 129.54 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "642e6fcd-c421-43d2-97b2-453f0371e4d8")
-	)
-	(wire
-		(pts
 			(xy 223.52 449.58) (xy 226.06 449.58)
 		)
 		(stroke
@@ -23899,7 +23749,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 64.77) (xy 127 64.77)
+			(xy 102.87 92.71) (xy 111.76 92.71)
 		)
 		(stroke
 			(width 0)
@@ -24406,16 +24256,6 @@
 			(type default)
 		)
 		(uuid "6b08b97b-69e6-49a5-9402-c351e8892731")
-	)
-	(wire
-		(pts
-			(xy 115.57 57.15) (xy 115.57 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b244542-ad71-445f-802f-5f2e888881b5")
 	)
 	(wire
 		(pts
@@ -25209,16 +25049,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 90.17) (xy 124.46 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "771f55a2-481a-44a9-85c3-f04091bdbbb4")
-	)
-	(wire
-		(pts
 			(xy 749.3 334.01) (xy 749.3 339.09)
 		)
 		(stroke
@@ -25579,16 +25409,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 83.82) (xy 106.68 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b8ef52a-4e1c-4ab0-bc7c-44030d623078")
-	)
-	(wire
-		(pts
 			(xy 118.11 130.81) (xy 125.73 130.81)
 		)
 		(stroke
@@ -25596,16 +25416,6 @@
 			(type default)
 		)
 		(uuid "7c17b50f-9c3c-4f55-97b2-d502f1231256")
-	)
-	(wire
-		(pts
-			(xy 74.93 76.2) (xy 74.93 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c27082c-2d1c-412b-a2e1-88ccfb7257a5")
 	)
 	(wire
 		(pts
@@ -26399,6 +26209,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 66.04) (xy 116.84 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8488fb68-f395-49ff-9973-7ff03322678e")
+	)
+	(wire
+		(pts
 			(xy 231.14 80.01) (xy 234.95 80.01)
 		)
 		(stroke
@@ -26686,16 +26506,6 @@
 			(type default)
 		)
 		(uuid "882bfea8-3523-43ea-94b0-2c0cb8af7b3b")
-	)
-	(wire
-		(pts
-			(xy 106.68 95.25) (xy 120.65 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "883173c3-22f5-4f7a-8707-4a2a8a48fed4")
 	)
 	(wire
 		(pts
@@ -27439,16 +27249,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 78.74) (xy 66.04 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "927902bb-1061-4209-8ab5-9f6218b6159d")
-	)
-	(wire
-		(pts
 			(xy 703.58 149.86) (xy 712.47 149.86)
 		)
 		(stroke
@@ -27629,7 +27429,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 86.36) (xy 71.12 86.36)
+			(xy 88.9 74.93) (xy 85.09 74.93)
 		)
 		(stroke
 			(width 0)
@@ -28059,16 +27859,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 76.2) (xy 71.12 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9980a453-9e39-4c52-bfcb-b5bb54b63348")
-	)
-	(wire
-		(pts
 			(xy 516.89 189.23) (xy 534.67 189.23)
 		)
 		(stroke
@@ -28249,13 +28039,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 87.63) (xy 111.76 87.63)
+			(xy 101.6 71.12) (xy 116.84 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9bf7230f-57f9-48f6-bcbb-63cc7c4e33e2")
+		(uuid "9bf1e363-abe3-4cef-8351-782969c9f59d")
 	)
 	(wire
 		(pts
@@ -28679,6 +28469,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 71.12) (xy 101.6 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0c4c6ef-890b-4625-995a-774f988123ff")
+	)
+	(wire
+		(pts
 			(xy 213.36 69.85) (xy 217.17 69.85)
 		)
 		(stroke
@@ -28849,16 +28649,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 76.2) (xy 86.36 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a320f25d-56d0-415a-85b3-0dede9957eff")
-	)
-	(wire
-		(pts
 			(xy 213.36 77.47) (xy 261.62 77.47)
 		)
 		(stroke
@@ -28939,6 +28729,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 66.04) (xy 85.09 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3c7efc4-8d73-492c-8f9b-7d31a47225b2")
+	)
+	(wire
+		(pts
 			(xy 468.63 445.77) (xy 467.36 445.77)
 		)
 		(stroke
@@ -28956,16 +28756,6 @@
 			(type default)
 		)
 		(uuid "a4049f11-28fd-4622-bf7c-4811f455f36b")
-	)
-	(wire
-		(pts
-			(xy 96.52 88.9) (xy 92.71 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a440005a-791b-4a30-9f76-9e0500444e2a")
 	)
 	(wire
 		(pts
@@ -29096,6 +28886,16 @@
 			(type default)
 		)
 		(uuid "a6c1824b-5f23-44a2-b818-33cd35f5f697")
+	)
+	(wire
+		(pts
+			(xy 102.87 85.09) (xy 119.38 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6c32918-2dcf-443e-91dd-0df3ffb479b2")
 	)
 	(wire
 		(pts
@@ -30279,16 +30079,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 78.74) (xy 129.54 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5d981d6-8fac-4a24-8adb-eb8f6c2dafa1")
-	)
-	(wire
-		(pts
 			(xy 309.88 77.47) (xy 321.31 77.47)
 		)
 		(stroke
@@ -30356,16 +30146,6 @@
 			(type default)
 		)
 		(uuid "b6e5815e-a5fc-4f4a-adc4-411e41db2331")
-	)
-	(wire
-		(pts
-			(xy 78.74 85.09) (xy 86.36 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6f3f1eb-dd79-492b-8508-0bdf429c7e70")
 	)
 	(wire
 		(pts
@@ -31679,16 +31459,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 76.2) (xy 106.68 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8eac3ab-c428-4666-a22f-0be2e854492c")
-	)
-	(wire
-		(pts
 			(xy 697.23 394.97) (xy 697.23 389.89)
 		)
 		(stroke
@@ -31749,7 +31519,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 41.91) (xy 374.65 41.91)
+			(xy 365.76 38.1) (xy 374.65 38.1)
 		)
 		(stroke
 			(width 0)
@@ -32149,16 +31919,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 92.71) (xy 74.93 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf64fa5a-2ea9-4f53-92e7-da65d14a23b9")
-	)
-	(wire
-		(pts
 			(xy 492.76 510.54) (xy 495.3 510.54)
 		)
 		(stroke
@@ -32296,16 +32056,6 @@
 			(type default)
 		)
 		(uuid "d135aec2-99ee-4d4f-b8fb-09c4f8883401")
-	)
-	(wire
-		(pts
-			(xy 115.57 69.85) (xy 134.62 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1506cfe-add4-4c9a-8a2a-2f06d8893121")
 	)
 	(wire
 		(pts
@@ -32739,16 +32489,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 87.63) (xy 134.62 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d79c7c97-0b96-45c6-9327-506d15bd4209")
-	)
-	(wire
-		(pts
 			(xy 561.34 330.2) (xy 563.88 330.2)
 		)
 		(stroke
@@ -32969,7 +32709,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 54.61) (xy 374.65 54.61)
+			(xy 365.76 50.8) (xy 374.65 50.8)
 		)
 		(stroke
 			(width 0)
@@ -33789,7 +33529,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 52.07) (xy 374.65 52.07)
+			(xy 364.49 48.26) (xy 374.65 48.26)
 		)
 		(stroke
 			(width 0)
@@ -33936,16 +33676,6 @@
 			(type default)
 		)
 		(uuid "e59f3f24-2b06-492d-a3fc-dca10bbb6984")
-	)
-	(wire
-		(pts
-			(xy 106.68 78.74) (xy 116.84 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5a21fe4-478a-4a2b-875f-3c0f5cc21ba0")
 	)
 	(wire
 		(pts
@@ -34389,6 +34119,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 68.58) (xy 116.84 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebc7c821-3214-4cf5-8089-a7387b03613a")
+	)
+	(wire
+		(pts
 			(xy 571.5 330.2) (xy 580.39 330.2)
 		)
 		(stroke
@@ -34689,16 +34429,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 57.15) (xy 115.57 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f30aa589-6e72-4830-9f86-6d213e527d8f")
-	)
-	(wire
-		(pts
 			(xy 626.11 184.15) (xy 626.11 177.8)
 		)
 		(stroke
@@ -34756,26 +34486,6 @@
 			(type default)
 		)
 		(uuid "f3d7cd43-7755-4932-90ea-f018638b4abb")
-	)
-	(wire
-		(pts
-			(xy 115.57 69.85) (xy 115.57 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3ee7c11-2c71-488e-8f13-305612f49517")
-	)
-	(wire
-		(pts
-			(xy 115.57 68.58) (xy 115.57 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f42befce-18cc-4e7e-8417-2ec19fbf93b1")
 	)
 	(wire
 		(pts
@@ -34866,16 +34576,6 @@
 			(type default)
 		)
 		(uuid "f52d32c2-c171-4d62-89c0-3868e79c4430")
-	)
-	(wire
-		(pts
-			(xy 115.57 54.61) (xy 127 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f56a993b-c25c-44b2-9ab2-141ed7cf415a")
 	)
 	(wire
 		(pts
@@ -35186,16 +34886,6 @@
 			(type default)
 		)
 		(uuid "f86556cc-725b-4db2-ada6-5b4346a62196")
-	)
-	(wire
-		(pts
-			(xy 120.65 95.25) (xy 120.65 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8700b67-8968-455d-9660-d78c77eb473f")
 	)
 	(wire
 		(pts
@@ -35847,6 +35537,16 @@
 		)
 		(uuid "04902cff-268e-4e78-a9ec-a29e34bf3f25")
 	)
+	(label "+VBAT_BUS"
+		(at 85.09 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "05383b91-f1cb-4491-9000-b53fde0a04ee")
+	)
 	(label "G_Q21"
 		(at 262.89 367.03 0)
 		(effects
@@ -35966,6 +35666,16 @@
 			(justify left bottom)
 		)
 		(uuid "09360cbe-22e2-4cd7-bb72-bf12529a4869")
+	)
+	(label "+12V_GATE"
+		(at 68.58 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09cac382-30cc-43ac-9a81-499a936f8914")
 	)
 	(label "+VBAT_BUS"
 		(at 643.89 377.19 0)
@@ -37017,16 +36727,6 @@
 		)
 		(uuid "370298be-d184-4e52-a7f2-20878a195a4e")
 	)
-	(label "+12V_GATE"
-		(at 110.49 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "37629db5-5231-4059-9178-7f76fe6770ac")
-	)
 	(label "MUX_S1"
 		(at 515.62 349.25 0)
 		(effects
@@ -37937,16 +37637,6 @@
 		)
 		(uuid "5e7d31ed-6fd4-43d6-9a9d-80f50475e016")
 	)
-	(label "+VBAT_BUS"
-		(at 68.58 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6016c942-df7f-4125-bcb8-b9f982323203")
-	)
 	(label "BLEED_24"
 		(at 415.29 236.22 0)
 		(effects
@@ -38108,7 +37798,7 @@
 		(uuid "66c95854-6fe6-4901-ab24-d06dc6b90452")
 	)
 	(label "SPK_DIN"
-		(at 365.76 44.45 0)
+		(at 365.76 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38677,16 +38367,6 @@
 		)
 		(uuid "7dc1d4bb-1e75-44f9-86fe-7311307f02c3")
 	)
-	(label "+VBAT_BUS"
-		(at 74.93 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7dd59734-e200-4a9b-ab87-4a0e773d517c")
-	)
 	(label "P1_B2"
 		(at 334.01 335.28 0)
 		(effects
@@ -39098,7 +38778,7 @@
 		(uuid "9213ec9e-8f35-4fd1-a0e4-39b25e1e95d7")
 	)
 	(label "+5V_HDD"
-		(at 365.76 54.61 0)
+		(at 365.76 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39236,6 +38916,16 @@
 			(justify right bottom)
 		)
 		(uuid "97e4890f-0b68-4609-ae4c-9e7c1a9bdc95")
+	)
+	(label "+12V_GATE"
+		(at 106.68 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98239d5f-1be7-4a86-9436-ae0d8117f885")
 	)
 	(label "SD_MOSI"
 		(at 265.43 212.09 0)
@@ -39408,7 +39098,7 @@
 		(uuid "a0dc2e0b-4a8f-42b3-9371-c30f987f4ad3")
 	)
 	(label "SPK_LRC"
-		(at 365.76 39.37 0)
+		(at 365.76 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40208,7 +39898,7 @@
 		(uuid "c26f07df-7e19-48bb-921c-78f276c6b344")
 	)
 	(label "SPK_BCLK"
-		(at 365.76 41.91 0)
+		(at 365.76 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43538,88 +43228,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 78.74 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "054c05c1-eda0-481c-bc97-e1ab1cb8e585")
-		(property "Reference" "C34"
-			(at 82.55 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF 50V"
-			(at 82.55 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
-			(at 79.7052 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 78.74 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b83c71a-199c-4571-8fbb-b78a39e45099")
-		)
-		(pin "2"
-			(uuid "c9a64d3e-182e-44de-8ea4-326bd2ee2205")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "C34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda2kicad:B1212S-1WR3_C5378012")
 		(at 142.24 459.74 0)
 		(unit 1)
@@ -44964,7 +44572,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 374.65 374.65 0)
 		(unit 1)
 		(body_style 1)
@@ -44986,7 +44594,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 379.73 375.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45019,10 +44627,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 374.65 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -45044,7 +44651,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 374.65 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -46435,7 +46042,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700uF 35V"
+		(property "Value" "4700uF 63V"
 			(at 135.89 235.3309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46446,7 +46053,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn"
 			(at 133.0452 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -48083,86 +47690,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 120.65 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "15dcffb5-9cef-43ac-9d92-45bf6d7ac746")
-		(property "Reference" "D3"
-			(at 120.3325 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SB560"
-			(at 120.3325 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-201AD_P15.24mm_Horizontal"
-			(at 120.65 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode"
-			(at 120.65 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "befbf20b-26d4-426e-a993-77bb052a25ef")
-		)
-		(pin "1"
-			(uuid "8295e292-e0a7-4a8a-b802-fa853e0a0cb4")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda2kicad:PC817C_C20612449")
 		(at 237.49 422.91 0)
 		(unit 1)
@@ -49662,7 +49189,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 429.26 374.65 0)
 		(unit 1)
 		(body_style 1)
@@ -49684,7 +49211,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 434.34 375.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49717,10 +49244,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 429.26 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -49742,7 +49268,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 429.26 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -51186,6 +50712,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 104.14 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1f74b917-e9a3-4f93-85c4-82e6318363ff")
+		(property "Reference" "#PWR03"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a65372b6-7ab8-41ab-b714-db9e8ce947e4")
+		)
+		(instances
+			(project "SURYAVEX_5K"
+				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Zener")
 		(at 647.7 482.6 0)
 		(mirror x)
@@ -51855,7 +51459,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 132.08 52.07 0)
+		(at 111.76 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51866,7 +51470,7 @@
 		(fields_autoplaced yes)
 		(uuid "232a0fc4-a9fb-458a-b2e2-b555ea34443c")
 		(property "Reference" "#PWR06"
-			(at 132.08 58.42 0)
+			(at 111.76 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51877,7 +51481,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.08 57.15 0)
+			(at 111.76 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51887,7 +51491,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 52.07 0)
+			(at 111.76 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51898,7 +51502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 52.07 0)
+			(at 111.76 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51909,7 +51513,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 132.08 52.07 0)
+			(at 111.76 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52806,7 +52410,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 482.6 515.62 0)
 		(unit 1)
 		(body_style 1)
@@ -52828,7 +52432,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 487.68 516.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52861,10 +52465,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 482.6 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -52886,7 +52489,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 482.6 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -54375,7 +53978,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 375.92 480.06 0)
 		(unit 1)
 		(body_style 1)
@@ -54397,7 +54000,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 381 481.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54430,10 +54033,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 375.92 480.06 0)
 			(hide yes)
 			(show_name no)
@@ -54455,7 +54057,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 375.92 480.06 0)
 			(hide yes)
 			(show_name no)
@@ -55290,7 +54892,7 @@
 				)
 			)
 		)
-		(property "Value" "P6KE36A"
+		(property "Value" "SMBJ64A"
 			(at 146.05 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55300,7 +54902,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SMB-SMC_Universal_Handsoldering"
 			(at 146.05 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -57095,7 +56697,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 481.33 340.36 0)
 		(unit 1)
 		(body_style 1)
@@ -57117,7 +56719,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 486.41 341.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57150,10 +56752,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 481.33 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -57175,7 +56776,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 481.33 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -60581,7 +60182,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "397d9da5-6752-4b62-9c4a-e800baf94d87")
-		(property "Reference" "D_Z39"
+		(property "Reference" "D39"
 			(at 744.22 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60643,7 +60244,7 @@
 		(instances
 			(project "SURYAVEX_5K"
 				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "D_Z39")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -64095,7 +63696,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 430.53 480.06 0)
 		(unit 1)
 		(body_style 1)
@@ -64117,7 +63718,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 435.61 481.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64150,10 +63751,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 430.53 480.06 0)
 			(hide yes)
 			(show_name no)
@@ -64175,7 +63775,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 430.53 480.06 0)
 			(hide yes)
 			(show_name no)
@@ -66171,7 +65771,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 321.31 307.34 0)
 		(unit 1)
 		(body_style 1)
@@ -66193,7 +65793,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 326.39 308.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66226,10 +65826,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 321.31 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -66251,7 +65850,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 321.31 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -66571,7 +66170,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700uF 35V"
+		(property "Value" "4700uF 63V"
 			(at 38.1 235.3309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66582,7 +66181,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn"
 			(at 35.2552 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -67228,84 +66827,6 @@
 			(project "SURYAVEX_5K"
 				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
 					(reference "#PWR0159")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 92.71 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5013ec80-58cf-4e72-a398-e416ff7ffd08")
-		(property "Reference" "#PWR03"
-			(at 92.71 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 92.71 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ecac734d-ca1f-4638-afea-2e5703042a07")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -69246,7 +68767,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 481.33 307.34 0)
 		(unit 1)
 		(body_style 1)
@@ -69268,7 +68789,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 486.41 308.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69301,10 +68822,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 481.33 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -69326,7 +68846,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 481.33 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -69350,84 +68870,6 @@
 			(project "SURYAVEX_5K"
 				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
 					(reference "Q96")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 124.46 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "56cceb14-1c64-4bb2-b82d-b03a2e611f76")
-		(property "Reference" "#PWR07"
-			(at 124.46 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 124.46 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "57cf40d8-a9b0-4b3d-89e3-85758bcf71f9")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -70265,7 +69707,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 322.58 480.06 0)
 		(unit 1)
 		(body_style 1)
@@ -70287,7 +69729,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 327.66 481.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70320,10 +69762,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 322.58 480.06 0)
 			(hide yes)
 			(show_name no)
@@ -70345,7 +69786,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 322.58 480.06 0)
 			(hide yes)
 			(show_name no)
@@ -73163,7 +72604,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700uF 35V"
+		(property "Value" "4700uF 63V"
 			(at 97.79 235.3309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73174,7 +72615,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn"
 			(at 94.9452 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -73302,7 +72743,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 110.49 60.96 180)
+		(at 102.87 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -73313,29 +72754,29 @@
 		(fields_autoplaced yes)
 		(uuid "627850e6-a9d6-4796-b6c8-92cfbfc73552")
 		(property "Reference" "C9"
-			(at 114.3 60.5789 0)
+			(at 106.68 86.7409 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "470uF 25V"
-			(at 114.3 63.1189 0)
+			(at 106.68 89.2809 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 109.5248 57.15 0)
+			(at 103.8352 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73346,7 +72787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 60.96 0)
+			(at 102.87 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73357,7 +72798,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 110.49 60.96 0)
+			(at 102.87 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73622,7 +73063,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 71.12 82.55 0)
+		(at 85.09 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -73633,7 +73074,7 @@
 		(fields_autoplaced yes)
 		(uuid "644ea205-241d-4505-ab82-e2a4ee75443c")
 		(property "Reference" "C12"
-			(at 74.93 80.3909 0)
+			(at 88.9 68.9609 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -73643,8 +73084,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220uF 35V"
-			(at 74.93 82.9309 0)
+		(property "Value" "220uF 100V"
+			(at 88.9 71.5009 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -73654,8 +73095,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
-			(at 72.0852 86.36 0)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+			(at 86.0552 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73666,7 +73107,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 82.55 0)
+			(at 85.09 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73677,7 +73118,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 71.12 82.55 0)
+			(at 85.09 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76256,7 +75697,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 375.92 515.62 0)
 		(unit 1)
 		(body_style 1)
@@ -76278,7 +75719,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 381 516.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76311,10 +75752,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 375.92 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -76336,7 +75776,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 375.92 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -77253,7 +76693,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 430.53 445.77 0)
 		(unit 1)
 		(body_style 1)
@@ -77275,7 +76715,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 435.61 447.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77308,10 +76748,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 430.53 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -77333,7 +76772,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 430.53 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -78536,7 +77975,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 321.31 410.21 0)
 		(unit 1)
 		(body_style 1)
@@ -78558,7 +77997,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 326.39 411.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78591,10 +78030,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 321.31 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -78616,7 +78054,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 321.31 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -79684,86 +79122,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 115.57 87.63 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "762b6572-0675-46d8-8d61-cd3038ff558b")
-		(property "Reference" "R266"
-			(at 115.57 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k 1%"
-			(at 115.57 83.82 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 115.57 89.408 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 115.57 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b17d52ff-0163-421a-a7bb-f578d0b12047")
-		)
-		(pin "1"
-			(uuid "fb35e101-5996-4aa7-9202-533cc6771298")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "R266")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 480.06 525.78 0)
 		(unit 1)
 		(body_style 1)
@@ -80088,7 +79446,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 66.04 86.36 0)
+		(at 88.9 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -80099,7 +79457,7 @@
 		(fields_autoplaced yes)
 		(uuid "780e5db1-9113-452b-be5e-e695f24a06ec")
 		(property "Reference" "#PWR04"
-			(at 66.04 92.71 0)
+			(at 88.9 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80110,7 +79468,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 66.04 91.44 0)
+			(at 88.9 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -80120,7 +79478,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 86.36 0)
+			(at 88.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80131,7 +79489,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 86.36 0)
+			(at 88.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80142,7 +79500,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 66.04 86.36 0)
+			(at 88.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81024,88 +80382,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 106.68 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7c9cfede-d7df-4b8f-bd7d-7a71e48a1f9a")
-		(property "Reference" "R151"
-			(at 109.22 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1.15k 1%"
-			(at 109.22 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 104.902 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 106.68 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5532b878-3beb-4618-8e10-d3b3d2cfa096")
-		)
-		(pin "2"
-			(uuid "5db5ab1d-e5a5-4e8f-8f7a-e6e18fa3eea7")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "R151")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 337.82 87.63 0)
 		(mirror x)
@@ -81128,7 +80404,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "NTC_10K_HDR"
+		(property "Value" "ESP32_PROG"
 			(at 340.36 85.0901 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81272,7 +80548,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 321.31 340.36 0)
 		(unit 1)
 		(body_style 1)
@@ -81294,7 +80570,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 326.39 341.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81327,10 +80603,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 321.31 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -81352,7 +80627,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 321.31 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -81779,7 +81054,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 321.31 374.65 0)
 		(unit 1)
 		(body_style 1)
@@ -81801,7 +81076,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 326.39 375.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81834,10 +81109,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 321.31 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -81859,7 +81133,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 321.31 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -82769,7 +82043,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 429.26 410.21 0)
 		(unit 1)
 		(body_style 1)
@@ -82791,7 +82065,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 434.34 411.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82824,10 +82098,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 429.26 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -82849,7 +82122,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 429.26 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -86253,7 +85526,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 127 60.96 0)
+		(at 119.38 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -86264,7 +85537,7 @@
 		(fields_autoplaced yes)
 		(uuid "8d9bf0cf-ac8f-41db-8060-ec2e852dff17")
 		(property "Reference" "C38"
-			(at 130.81 59.6899 0)
+			(at 123.19 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -86275,7 +85548,7 @@
 			)
 		)
 		(property "Value" "100nF 50V"
-			(at 130.81 62.2299 0)
+			(at 123.19 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -86286,7 +85559,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
-			(at 127.9652 64.77 0)
+			(at 120.3452 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86297,7 +85570,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 60.96 0)
+			(at 119.38 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86308,7 +85581,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 127 60.96 0)
+			(at 119.38 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86702,7 +85975,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700uF 35V"
+		(property "Value" "4700uF 63V"
 			(at 116.84 235.3309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86713,7 +85986,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn"
 			(at 113.9952 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -87798,7 +87071,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x07")
-		(at 379.73 46.99 0)
+		(at 379.73 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -87809,7 +87082,7 @@
 		(fields_autoplaced yes)
 		(uuid "92112903-8e06-4a0d-b0b2-c83b25c05b83")
 		(property "Reference" "J21"
-			(at 382.27 45.7199 0)
+			(at 382.27 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87820,7 +87093,7 @@
 			)
 		)
 		(property "Value" "MAX98357A_AMP"
-			(at 382.27 48.2599 0)
+			(at 382.27 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87831,7 +87104,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical"
-			(at 379.73 46.99 0)
+			(at 379.73 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87842,7 +87115,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 379.73 46.99 0)
+			(at 379.73 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87853,7 +87126,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 379.73 46.99 0)
+			(at 379.73 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88846,88 +88119,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 66.04 82.55 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "96411033-c3f1-419f-8a90-d3453b1b9a90")
-		(property "Reference" "C37"
-			(at 62.23 81.2799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF 50V"
-			(at 62.23 83.8199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
-			(at 65.0748 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 66.04 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3f20c6e1-53e8-4ff8-98be-86be6c67d71e")
-		)
-		(pin "1"
-			(uuid "be812d69-b790-4a04-b786-da15a75e2128")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "C37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x16")
 		(at 575.31 345.44 0)
 		(mirror y)
@@ -89767,7 +88958,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 429.26 307.34 0)
 		(unit 1)
 		(body_style 1)
@@ -89789,7 +88980,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 434.34 308.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89822,10 +89013,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 429.26 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -89847,7 +89037,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 429.26 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -90273,7 +89463,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 482.6 445.77 0)
 		(unit 1)
 		(body_style 1)
@@ -90295,7 +89485,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 487.68 447.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90328,10 +89518,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 482.6 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -90353,7 +89542,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 482.6 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -90728,7 +89917,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 322.58 445.77 0)
 		(unit 1)
 		(body_style 1)
@@ -90750,7 +89939,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 327.66 447.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90783,10 +89972,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 322.58 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -90808,7 +89996,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 322.58 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -92492,7 +91680,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2e98534-12e1-437f-84f4-7c94a6fb31e4")
-		(property "Reference" "D_Z40"
+		(property "Reference" "D40"
 			(at 744.22 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92554,7 +91742,7 @@
 		(instances
 			(project "SURYAVEX_5K"
 				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "D_Z40")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -93158,7 +92346,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 429.26 340.36 0)
 		(unit 1)
 		(body_style 1)
@@ -93180,7 +92368,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 434.34 341.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93213,10 +92401,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 429.26 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -93238,7 +92425,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 429.26 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -93605,7 +92792,7 @@
 				)
 			)
 		)
-		(property "Value" "470k"
+		(property "Value" "220k"
 			(at 593.09 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96986,7 +96173,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 430.53 515.62 0)
 		(unit 1)
 		(body_style 1)
@@ -97008,7 +96195,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 435.61 516.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97041,10 +96228,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 430.53 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -97066,7 +96252,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 430.53 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -97658,84 +96844,6 @@
 			(project "SURYAVEX_5K"
 				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
 					(reference "R154")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 129.54 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b3efc7c8-901d-4ef8-94cc-140eb5c05ac5")
-		(property "Reference" "#PWR05"
-			(at 129.54 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.54 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a37bfc86-58f5-46d1-90e8-fc9b9a98daa1")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -98570,7 +97678,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 364.49 52.07 0)
+		(at 364.49 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -98581,7 +97689,7 @@
 		(fields_autoplaced yes)
 		(uuid "b624607d-26de-4d95-a116-416b854902ce")
 		(property "Reference" "#PWR0223"
-			(at 364.49 58.42 0)
+			(at 364.49 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98592,7 +97700,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 364.49 57.15 0)
+			(at 364.49 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98602,7 +97710,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 364.49 52.07 0)
+			(at 364.49 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98613,7 +97721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 364.49 52.07 0)
+			(at 364.49 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98624,7 +97732,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 364.49 52.07 0)
+			(at 364.49 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100075,6 +99183,84 @@
 			(project "SURYAVEX_5K"
 				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
 					(reference "R258")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 106.68 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bbee1554-6820-4bdd-8049-0216899dd437")
+		(property "Reference" "#PWR05"
+			(at 106.68 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 106.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14eefc49-b405-4217-b767-0b9108dd95a0")
+		)
+		(instances
+			(project "SURYAVEX_5K"
+				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -101855,7 +101041,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700uF 35V"
+		(property "Value" "4700uF 63V"
 			(at 78.74 235.3309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101866,7 +101052,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn"
 			(at 75.8952 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -103142,6 +102328,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 121.92 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4b2feb7-7488-417d-b094-302e481464a1")
+		(property "Reference" "U11"
+			(at 124.46 68.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BUCK_60V_TO_12V_5A"
+			(at 124.46 71.1199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWire-1.5sqmm_1x04_P7.8mm_D1.7mm_OD3.9mm"
+			(at 121.92 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 121.92 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c72daba-2e27-440a-8efc-5de4c5c16ffa")
+		)
+		(pin "2"
+			(uuid "55a43532-357e-4117-a49b-334b4d643e76")
+		)
+		(pin "3"
+			(uuid "d132a910-15d9-4387-8ca4-ada08493c2fa")
+		)
+		(pin "4"
+			(uuid "dcffb17d-c5b9-46fa-91aa-1bb139927196")
+		)
+		(instances
+			(project "SURYAVEX_5K"
+				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 58.42 138.43 0)
 		(unit 1)
@@ -103856,7 +103130,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 374.65 307.34 0)
 		(unit 1)
 		(body_style 1)
@@ -103878,7 +103152,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 379.73 308.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103911,10 +103185,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 374.65 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -103936,7 +103209,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 374.65 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -107080,7 +106353,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 322.58 515.62 0)
 		(unit 1)
 		(body_style 1)
@@ -107102,7 +106375,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 327.66 516.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107135,10 +106408,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 322.58 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -107160,7 +106432,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 322.58 515.62 0)
 			(hide yes)
 			(show_name no)
@@ -107711,7 +106983,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 481.33 410.21 0)
 		(unit 1)
 		(body_style 1)
@@ -107733,7 +107005,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 486.41 411.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107766,10 +107038,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 481.33 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -107791,7 +107062,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 481.33 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -111539,95 +110810,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:XL4015")
-		(at 96.52 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "deafd6e7-49de-467c-bd02-92e2e0f52ca6")
-		(property "Reference" "U11"
-			(at 96.52 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "XL4015E1"
-			(at 96.52 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-263-5_TabPin3"
-			(at 118.11 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.xlsemi.net/datasheet/XL4015%20datasheet-English.pdf"
-			(at 96.52 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "5A 180kHz 36V Buck DC to DC Converter"
-			(at 96.52 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "93a02a2b-c6aa-44ee-9106-6fda17ee62b8")
-		)
-		(pin "3"
-			(uuid "24ae0a02-49a1-4c33-a7e3-97a00c6566c6")
-		)
-		(pin "4"
-			(uuid "6456111e-e9a4-4c8b-a912-f406def0850c")
-		)
-		(pin "2"
-			(uuid "cb3425a7-49a0-4ef1-ba6e-e2c43cef6e5e")
-		)
-		(pin "5"
-			(uuid "38f534f9-1ce6-4336-9f68-472c906529de")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "U11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 436.88 440.69 90)
 		(unit 1)
@@ -112696,7 +111878,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700uF 35V"
+		(property "Value" "4700uF 63V"
 			(at 58.42 235.3309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -112707,7 +111889,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn"
 			(at 55.5752 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -113302,7 +112484,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "NTC_MPPT_HDR"
 			(at 349.25 58.4201 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113362,7 +112544,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 374.65 410.21 0)
 		(unit 1)
 		(body_style 1)
@@ -113384,7 +112566,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 379.73 411.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113417,10 +112599,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 374.65 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -113442,7 +112623,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 374.65 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -115723,7 +114904,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 482.6 480.06 0)
 		(unit 1)
 		(body_style 1)
@@ -115745,7 +114926,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 487.68 481.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115778,10 +114959,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 482.6 480.06 0)
 			(hide yes)
 			(show_name no)
@@ -115803,7 +114983,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 482.6 480.06 0)
 			(hide yes)
 			(show_name no)
@@ -117154,7 +116334,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 481.33 374.65 0)
 		(unit 1)
 		(body_style 1)
@@ -117176,7 +116356,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 486.41 375.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117209,10 +116389,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 481.33 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -117234,7 +116413,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 481.33 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -117673,86 +116852,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 110.49 76.2 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f195f99f-2bfc-428d-8685-ff90bb20a30f")
-		(property "Reference" "L2"
-			(at 110.49 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "47uH 5A"
-			(at 110.49 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L16.0mm_W8.0mm_P7.62mm"
-			(at 110.49 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 110.49 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2cce674c-bf73-444a-86e7-f20f89c7fc7e")
-		)
-		(pin "1"
-			(uuid "625fdd83-ca36-4569-b71d-18ed1e54a38a")
-		)
-		(instances
-			(project "SURYAVEX_5K"
-				(path "/d31e3454-2ac3-4378-8dc4-5530e996359b"
-					(reference "L2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 318.77 350.52 0)
 		(unit 1)
@@ -117835,7 +116934,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 374.65 340.36 0)
 		(unit 1)
 		(body_style 1)
@@ -117857,7 +116956,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 379.73 341.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117890,10 +116989,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 374.65 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -117915,7 +117013,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 374.65 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -118266,7 +117364,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC327")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 375.92 445.77 0)
 		(unit 1)
 		(body_style 1)
@@ -118288,7 +117386,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC327"
+		(property "Value" "2N5401"
 			(at 381 447.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118321,10 +117419,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 375.92 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -118346,7 +117443,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
+		(property "Sim.Pins" "1=E 2=B 3=C"
 			(at 375.92 445.77 0)
 			(hide yes)
 			(show_name no)
