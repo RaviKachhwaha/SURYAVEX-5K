@@ -5,14 +5,13 @@
 	(uuid "d31e3454-2ac3-4378-8dc4-5530e996359b")
 	(paper "A1")
 	(title_block
-		(title "SURYAVEX-5K - 2.5kW Cont / 5kW Burst / 1S-32S BHMS")
+		(title "SURYAVEX-5K - 4.5kW Cont / 7.5kW Burst / 1S-32S BHMS")
 		(date "2026-12-26")
 		(rev "v1.0")
 		(company "Engineered & Design by Ravi Kachhwaha")
-		(comment 1 "Inverter: EGS002 + 12x IRFB4110 + 2.5kVA Pure-Copper LF Tx (<8ms Triac+Relay UPS)")
-		(comment 2 "Solar MPPT: 450V Buck (2x FGH60N60SMD, 2x MUR1560, TLP250H, B1215S-1WR2 +15V, Low-Side ACS712, 8kWp Ready)")
-		(comment 3 "4-Port Multi-Chemistry Hub: Port 1 5kW/263A (M8) + Ports 2-4 >=2kW/103A (M6) + Low-Side FL-2 Shunts")
-		(comment 4 "BHMS & AI: 4x CD74HC4067 + ADS1115 (1S-32S Ready) + 4x HLK-B1212S-2WR3 + PC817 (1k Pull-Down) | 32x 2N2222A + 28x BC327 Level-Shifted Bleed + ESP32-S3 SIMD Edge-AI")
+		(comment 1 "SURYAVEX-5K v1.0 is a dual-voltage 24V (2.5 kW cont / 5 kW burst)")
+		(comment 2 "and 48V (4.5 kW cont / 7.5 kW burst) 230V 50Hz Pure Sine Wave Solar ")
+		(comment 3 "PCU with <8 ms UPS bypass and <10 µs hardware short-circuit protection.")
 	)
 	(lib_symbols
 		(symbol "Comparator:LM393"
@@ -13767,7 +13766,7 @@
 		)
 		(uuid "c9bd74ce-0a8a-4663-bd03-13a2504ec32e")
 	)
-	(text "SECTION 2: ESP32-S3 EDGE-AI, DUAL OLED & STORAGE"
+	(text "SECTION 2: ESP32-S3 EDGE-AI, DUAL OLED, VOICE & 4G LTE"
 		(exclude_from_sim no)
 		(at 182.245 31.115 0)
 		(effects
@@ -13779,7 +13778,7 @@
 		)
 		(uuid "00ddbd65-e790-4110-9559-a95aa4d40c8f")
 	)
-	(text "24V Bus Bank (6x 4700uF 35V) | 2x XL4015 5A (+12V_GATE & +5V_HDD) + P6KE36A TVS \n\n| MP1584 (+3V3 from +12V_GATE) | PWR_FLAGs"
+	(text "24V/48V Bus Bank (6x 4700uF 63V) + SMBJ64A TVS | 60V-12V 5A Buck (+12V_GATE) \n\n| Cascaded XL4015 (+5V_HDD) & MP1584 (+3V3) | PWR_FLAGs"
 		(exclude_from_sim no)
 		(at 24 37.08 0)
 		(effects
@@ -13802,7 +13801,7 @@
 		)
 		(uuid "19ea65ef-bdb1-4a71-a671-d7442c46eee3")
 	)
-	(text "EGS002 + 12x IRFB4110 | 2.5kVA Pure-Cu LF Tx T1 | BTA41-600B (RC Snubber) + MOC3052 600V + K1 30A Relay | 5V ZMPT101B/ZMCT103C \n\n| Biased LM393 <10us Trip"
+	(text "EGS002 + 12x IRFB4110 | Ext. 24V (3kVA) / 48V (5.5-6kVA) Pure-Cu Tx | BTA41-600B + MOC3052 + K1 30A Relay | 5V ZMPT101B/ZMCT103C\n\n| Biased LM393 <10us Trip"
 		(exclude_from_sim no)
 		(at 625.602 282.448 0)
 		(effects
@@ -13813,7 +13812,7 @@
 		)
 		(uuid "33e363cd-e55f-4b3c-9bc3-46abdd45f1b1")
 	)
-	(text "SECTION 6: 5kW H-BRIDGE, <8ms UPS & AC METERING"
+	(text "SECTION 6: 24V/48V H-BRIDGE (4.5kW/7.5kW PEAK), <8ms UPS&AC METERING"
 		(exclude_from_sim no)
 		(at 625.602 276.448 0)
 		(effects
@@ -13825,7 +13824,7 @@
 		)
 		(uuid "55e60fd9-1216-4e97-95c9-d63c3a4a191c")
 	)
-	(text "ESP32-S3-WROOM-1U (DO NOT USE Pins 28-30 PSRAM!) | 2x 0.96in OLED (0x3C/0x3D) | DS3231 | MicroSD | USB HDD | INMP441"
+	(text "ESP32-S3-WROOM-1U | 2x OLED | DS3231 | MicroSD & USB HDD | INMP441 + MAX98357A | RS485 | WS2812B | SIM A7670C 4G"
 		(exclude_from_sim no)
 		(at 182.245 37.115 0)
 		(effects
@@ -13860,7 +13859,7 @@
 		)
 		(uuid "75c834a7-079a-4037-b361-037cfc54d341")
 	)
-	(text "Port1 M8 (5kW/263A, 6x IRFB4110) | Ports 2-4 M6 (>=2kW/103A, 12x IRFB4110) | Low-Side FL-2 Shunts + 4x INA226 | ADS1115 + 4x CD74HC4067 | 4x HLK-B1212S-2WR3 + PC817 (1k Pull-Down) | 32x 2N2222A + 28x BC327 Level-Shifted Bleed"
+	(text "Port1 M8 (24V/48V, 6x IRFB4110) | Ports 2-4 M8 (12x IRFB4110) | Low-Side FL-2 Shunts + 4x INA226 | ADS1115 + 4x CD74HC4067 | 4x HLK-B1212S-2WR3 + PC817 | 32x 2N2222A + 28x 2N5401 (150V) Bleed"
 		(exclude_from_sim no)
 		(at 26.416 280.416 0)
 		(effects
@@ -13895,7 +13894,7 @@
 		)
 		(uuid "a362f882-3c31-4623-aa99-fe7f187a3ae2")
 	)
-	(text "Blue Pill 72MHz | UART OTA Bridge | 6x 74HC595D (32-Cell Bleed + 12-LED) | BZ1 | NTC1-4 | Fan PWM"
+	(text "Blue Pill 72MHz | UART OTA Bridge | 6x 74HC595D (32-Cell Bleed + 12-LED) | 24V/48V Bus Sense (220k/10k) | BZ1 | NTC1-4 | Fan PWM"
 		(exclude_from_sim no)
 		(at 411.44 37.08 0)
 		(effects
