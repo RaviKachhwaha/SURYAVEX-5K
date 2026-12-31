@@ -35804,6 +35804,16 @@
 		)
 		(uuid "0d3ba47c-225d-4ac8-83c2-b1078ca30069")
 	)
+	(label "BAT_POS_P4"
+		(at 91.44 303.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d45c94a-98af-42cb-849e-8d43a1b38e1f")
+	)
 	(label "MUX_S1"
 		(at 515.62 379.73 0)
 		(effects
@@ -37894,6 +37904,16 @@
 		)
 		(uuid "68eb7c81-8fe1-4d34-860a-f64df87eacdd")
 	)
+	(label "BAT_NEG_P4"
+		(at 262.89 299.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ad21211-2b8d-4758-9e05-e746c75e1d95")
+	)
 	(label "MIC_SD"
 		(at 200.66 139.7 0)
 		(effects
@@ -38624,6 +38644,16 @@
 		)
 		(uuid "86f76585-79db-4e3b-bd07-426c7adac67a")
 	)
+	(label "BAT_POS_P1"
+		(at 25.4 308.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "86fda1f6-219c-41be-93ae-fa90de3caa42")
+	)
 	(label "+3V3"
 		(at 274.32 245.11 0)
 		(effects
@@ -38844,6 +38874,16 @@
 		)
 		(uuid "933c23cc-b103-43e4-9d85-f89b95cc4831")
 	)
+	(label "BAT_NEG_P2"
+		(at 195.58 299.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "938b2d3e-a49c-42cc-a988-a7e9301d9d84")
+	)
 	(label "+PV_HV"
 		(at 688.34 64.77 0)
 		(effects
@@ -39043,6 +39083,16 @@
 			(justify left bottom)
 		)
 		(uuid "99cf4ccf-590c-4030-8fd9-5e6ea47e79a1")
+	)
+	(label "BAT_NEG_P3"
+		(at 228.6 299.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a701c24-2a51-430d-9f46-7e96e616760d")
 	)
 	(label "BLEED_4"
 		(at 290.83 369.57 0)
@@ -39704,6 +39754,16 @@
 		)
 		(uuid "b95d89a5-c221-40ca-95a4-4471f7d6bd00")
 	)
+	(label "BAT_POS_P3"
+		(at 25.4 463.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9a18592-f7f9-4432-8f5d-17d28c278035")
+	)
 	(label "BLEED_24"
 		(at 400.05 510.54 0)
 		(effects
@@ -39893,6 +39953,16 @@
 			(justify left bottom)
 		)
 		(uuid "c1194059-5990-49d4-9781-6d1c7f372786")
+	)
+	(label "BAT_POS_P2"
+		(at 25.4 388.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c11e7d67-c253-4d37-9a8c-d704f0ff474e")
 	)
 	(label "+3V3"
 		(at 778.51 504.19 0)
@@ -41433,6 +41503,16 @@
 			(justify left bottom)
 		)
 		(uuid "fe14a63d-1315-4481-8a37-0dcec9835d39")
+	)
+	(label "BAT_NEG_P1"
+		(at 163.83 299.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "feae1681-6d73-43f1-ac10-4e5e58426c4c")
 	)
 	(label "G_Q13"
 		(at 49.53 298.45 0)

@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 1.0,
+          "height": 2.0,
+          "width": 2.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 15.0,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -226,7 +226,13 @@
         0.5,
         0.8,
         1.0,
+        1.25,
+        1.35,
+        1.5,
+        1.75,
+        1.9,
         2.0,
+        2.5,
         3.5,
         5.0,
         6.0,
@@ -836,20 +842,40 @@
         "pattern": "*NTC_*"
       },
       {
-        "netclass": "ANALOG_KELVIN",
-        "pattern": "*J38*"
-      },
-      {
-        "netclass": "ANALOG_KELVIN",
-        "pattern": "*J39*"
-      },
-      {
-        "netclass": "ANALOG_KELVIN",
-        "pattern": "*J40*"
-      },
-      {
         "netclass": "GND",
         "pattern": "*GND*"
+      },
+      {
+        "netclass": "PWR_BUS_250A",
+        "pattern": "*BAT_POS_P1*"
+      },
+      {
+        "netclass": "PWR_BUS_250A",
+        "pattern": "*BAT_NEG_P1*"
+      },
+      {
+        "netclass": "PWR_PORT_100A",
+        "pattern": "*BAT_POS_P2*"
+      },
+      {
+        "netclass": "PWR_PORT_100A",
+        "pattern": "*BAT_POS_P3*"
+      },
+      {
+        "netclass": "PWR_PORT_100A",
+        "pattern": "*BAT_POS_P4*"
+      },
+      {
+        "netclass": "PWR_PORT_100A",
+        "pattern": "*BAT_NEG_P2*"
+      },
+      {
+        "netclass": "PWR_PORT_100A",
+        "pattern": "*BAT_NEG_P3*"
+      },
+      {
+        "netclass": "PWR_PORT_100A",
+        "pattern": "*BAT_NEG_P4*"
       }
     ]
   },
