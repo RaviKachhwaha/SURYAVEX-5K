@@ -13905,7 +13905,7 @@
 		)
 		(uuid "c62029e3-ed70-45a1-9428-337d8f1123b7")
 	)
-	(text "2x FGH60N60SMD IGBT | 2x MUR1560 | 2x TLP250H | Mornsun B1215S-1WR2 (+15V VGE)\n\n| Low-Side ACS712-30A | 4x220k+5.6k 500V Divider | L1 100uH"
+	(text "2x FGH60N60SMD IGBT | 2x RHRG8060 | 2x TLP250H | Mornsun B1215S-1WR2 (+15V VGE)\n\n| Low-Side ACS712-30A | 4x220k+5.6k 500V Divider | Ext. L1 100uH 100A"
 		(exclude_from_sim no)
 		(at 671.7 36.97 0)
 		(effects
@@ -14307,7 +14307,7 @@
 		(uuid "3df2ff67-e941-4ad8-9984-0f5c38f2c326")
 	)
 	(junction
-		(at 764.54 54.61)
+		(at 765.81 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3eb67a85-662e-452a-8f42-c0a1522940d0")
@@ -14355,7 +14355,7 @@
 		(uuid "452509f9-eb05-412b-82a0-3d9a9a0c5bc4")
 	)
 	(junction
-		(at 765.81 62.23)
+		(at 767.08 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "47460a48-3baa-49ce-a8ae-f1a11524e127")
@@ -14493,7 +14493,7 @@
 		(uuid "5fd7b0d9-84fe-415b-816a-23d14d6af8a7")
 	)
 	(junction
-		(at 779.78 43.18)
+		(at 781.05 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ffd389a-9a5f-4704-8604-3fa53dd26281")
@@ -16108,7 +16108,7 @@
 	)
 	(wire
 		(pts
-			(xy 784.86 52.07) (xy 784.86 43.18)
+			(xy 786.13 52.07) (xy 786.13 43.18)
 		)
 		(stroke
 			(width 0)
@@ -16208,7 +16208,7 @@
 	)
 	(wire
 		(pts
-			(xy 764.54 54.61) (xy 767.08 54.61)
+			(xy 765.81 54.61) (xy 768.35 54.61)
 		)
 		(stroke
 			(width 0)
@@ -17158,7 +17158,7 @@
 	)
 	(wire
 		(pts
-			(xy 702.31 241.3) (xy 702.31 247.65)
+			(xy 697.23 241.3) (xy 697.23 247.65)
 		)
 		(stroke
 			(width 0)
@@ -17198,7 +17198,7 @@
 	)
 	(wire
 		(pts
-			(xy 767.08 54.61) (xy 767.08 57.15)
+			(xy 768.35 54.61) (xy 768.35 57.15)
 		)
 		(stroke
 			(width 0)
@@ -17358,7 +17358,7 @@
 	)
 	(wire
 		(pts
-			(xy 767.08 57.15) (xy 784.86 57.15)
+			(xy 768.35 57.15) (xy 786.13 57.15)
 		)
 		(stroke
 			(width 0)
@@ -18178,7 +18178,7 @@
 	)
 	(wire
 		(pts
-			(xy 768.35 45.72) (xy 768.35 43.18)
+			(xy 769.62 45.72) (xy 769.62 43.18)
 		)
 		(stroke
 			(width 0)
@@ -20348,7 +20348,7 @@
 	)
 	(wire
 		(pts
-			(xy 742.95 54.61) (xy 764.54 54.61)
+			(xy 744.22 54.61) (xy 765.81 54.61)
 		)
 		(stroke
 			(width 0)
@@ -23868,6 +23868,16 @@
 	)
 	(wire
 		(pts
+			(xy 697.23 215.9) (xy 702.31 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "677f5501-7ff2-40aa-b743-49fa83c968b3")
+	)
+	(wire
+		(pts
 			(xy 414.02 77.47) (xy 414.02 80.01)
 		)
 		(stroke
@@ -23958,7 +23968,7 @@
 	)
 	(wire
 		(pts
-			(xy 702.31 227.33) (xy 708.66 227.33)
+			(xy 697.23 227.33) (xy 708.66 227.33)
 		)
 		(stroke
 			(width 0)
@@ -24068,7 +24078,7 @@
 	)
 	(wire
 		(pts
-			(xy 702.31 233.68) (xy 702.31 227.33)
+			(xy 697.23 233.68) (xy 697.23 227.33)
 		)
 		(stroke
 			(width 0)
@@ -24508,7 +24518,7 @@
 	)
 	(wire
 		(pts
-			(xy 764.54 62.23) (xy 765.81 62.23)
+			(xy 765.81 62.23) (xy 767.08 62.23)
 		)
 		(stroke
 			(width 0)
@@ -24738,7 +24748,7 @@
 	)
 	(wire
 		(pts
-			(xy 742.95 54.61) (xy 742.95 55.88)
+			(xy 744.22 54.61) (xy 744.22 55.88)
 		)
 		(stroke
 			(width 0)
@@ -25058,7 +25068,7 @@
 	)
 	(wire
 		(pts
-			(xy 718.82 199.39) (xy 718.82 207.01)
+			(xy 718.82 198.12) (xy 718.82 207.01)
 		)
 		(stroke
 			(width 0)
@@ -25858,7 +25868,7 @@
 	)
 	(wire
 		(pts
-			(xy 768.35 53.34) (xy 768.35 54.61)
+			(xy 769.62 53.34) (xy 769.62 54.61)
 		)
 		(stroke
 			(width 0)
@@ -25918,7 +25928,7 @@
 	)
 	(wire
 		(pts
-			(xy 702.31 247.65) (xy 708.66 247.65)
+			(xy 697.23 247.65) (xy 708.66 247.65)
 		)
 		(stroke
 			(width 0)
@@ -28238,7 +28248,7 @@
 	)
 	(wire
 		(pts
-			(xy 768.35 43.18) (xy 779.78 43.18)
+			(xy 769.62 43.18) (xy 781.05 43.18)
 		)
 		(stroke
 			(width 0)
@@ -28698,7 +28708,7 @@
 	)
 	(wire
 		(pts
-			(xy 742.95 63.5) (xy 765.81 63.5)
+			(xy 744.22 63.5) (xy 767.08 63.5)
 		)
 		(stroke
 			(width 0)
@@ -28925,6 +28935,16 @@
 			(type default)
 		)
 		(uuid "a7092d98-0091-4d59-a21c-cb69c1237f12")
+	)
+	(wire
+		(pts
+			(xy 697.23 198.12) (xy 702.31 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a71855dc-57f0-4fe6-9e73-0ec85c8ac0e7")
 	)
 	(wire
 		(pts
@@ -29268,7 +29288,7 @@
 	)
 	(wire
 		(pts
-			(xy 765.81 62.23) (xy 768.35 62.23)
+			(xy 767.08 62.23) (xy 769.62 62.23)
 		)
 		(stroke
 			(width 0)
@@ -29358,7 +29378,7 @@
 	)
 	(wire
 		(pts
-			(xy 768.35 54.61) (xy 784.86 54.61)
+			(xy 769.62 54.61) (xy 786.13 54.61)
 		)
 		(stroke
 			(width 0)
@@ -30138,7 +30158,7 @@
 	)
 	(wire
 		(pts
-			(xy 765.81 63.5) (xy 765.81 62.23)
+			(xy 767.08 63.5) (xy 767.08 62.23)
 		)
 		(stroke
 			(width 0)
@@ -30548,7 +30568,7 @@
 	)
 	(wire
 		(pts
-			(xy 718.82 207.01) (xy 718.82 213.36)
+			(xy 718.82 207.01) (xy 718.82 215.9)
 		)
 		(stroke
 			(width 0)
@@ -31958,7 +31978,7 @@
 	)
 	(wire
 		(pts
-			(xy 768.35 62.23) (xy 768.35 59.69)
+			(xy 769.62 62.23) (xy 769.62 59.69)
 		)
 		(stroke
 			(width 0)
@@ -32518,7 +32538,7 @@
 	)
 	(wire
 		(pts
-			(xy 718.82 213.36) (xy 712.47 213.36)
+			(xy 718.82 215.9) (xy 712.47 215.9)
 		)
 		(stroke
 			(width 0)
@@ -34068,7 +34088,7 @@
 	)
 	(wire
 		(pts
-			(xy 768.35 59.69) (xy 784.86 59.69)
+			(xy 769.62 59.69) (xy 786.13 59.69)
 		)
 		(stroke
 			(width 0)
@@ -34488,7 +34508,7 @@
 	)
 	(wire
 		(pts
-			(xy 712.47 199.39) (xy 718.82 199.39)
+			(xy 712.47 198.12) (xy 718.82 198.12)
 		)
 		(stroke
 			(width 0)
@@ -34848,7 +34868,7 @@
 	)
 	(wire
 		(pts
-			(xy 702.31 199.39) (xy 702.31 213.36)
+			(xy 697.23 198.12) (xy 697.23 215.9)
 		)
 		(stroke
 			(width 0)
@@ -35018,7 +35038,7 @@
 	)
 	(wire
 		(pts
-			(xy 779.78 43.18) (xy 784.86 43.18)
+			(xy 781.05 43.18) (xy 786.13 43.18)
 		)
 		(stroke
 			(width 0)
@@ -36957,7 +36977,7 @@
 		(uuid "413f7a84-12ba-4f6b-b1fc-ae2b3862f408")
 	)
 	(label "MPPT_SW_NODE"
-		(at 702.31 205.74 0)
+		(at 697.23 205.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -37697,7 +37717,7 @@
 		(uuid "60fb8062-89c2-44a9-96f0-d2399e22a24e")
 	)
 	(label "+12V_GATE"
-		(at 773.43 54.61 0)
+		(at 774.7 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39107,7 +39127,7 @@
 		(uuid "a18c1617-cd96-404e-bb10-383fc3d613c3")
 	)
 	(label "+15V_ISO_MPPT"
-		(at 768.35 59.69 0)
+		(at 769.62 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40527,7 +40547,7 @@
 		(uuid "d926638a-2a5f-4414-a9d4-8bbe389b167c")
 	)
 	(label "MPPT_SW_NODE"
-		(at 768.35 57.15 0)
+		(at 769.62 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45164,7 +45184,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 742.95 59.69 0)
+		(at 744.22 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -45175,7 +45195,7 @@
 		(fields_autoplaced yes)
 		(uuid "0cd965ed-de78-4648-9f22-bd35b0685ce8")
 		(property "Reference" "R156"
-			(at 745.49 58.4199 0)
+			(at 746.76 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45186,7 +45206,7 @@
 			)
 		)
 		(property "Value" "2.2k"
-			(at 745.49 60.9599 0)
+			(at 746.76 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -45197,7 +45217,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 741.172 59.69 90)
+			(at 742.442 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45208,7 +45228,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 742.95 59.69 0)
+			(at 744.22 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45219,7 +45239,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 742.95 59.69 0)
+			(at 744.22 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47809,7 +47829,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 702.31 237.49 0)
+		(at 697.23 237.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47820,7 +47840,7 @@
 		(fields_autoplaced yes)
 		(uuid "1679949c-7f75-408a-a203-ee102e6a8849")
 		(property "Reference" "L1"
-			(at 703.58 236.2199 0)
+			(at 698.5 236.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47830,8 +47850,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uH"
-			(at 703.58 238.7599 0)
+		(property "Value" "100uH_100A_EXT"
+			(at 698.5 238.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47841,8 +47861,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L33.0mm_W17.8mm_P12.70mm_Pulse_KM-5"
-			(at 702.31 237.49 0)
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x02_P7.2mm_D2.4mm_OD3.6mm"
+			(at 697.23 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47853,7 +47873,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 702.31 237.49 0)
+			(at 697.23 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47864,7 +47884,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 702.31 237.49 0)
+			(at 697.23 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49298,7 +49318,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 764.54 58.42 0)
+		(at 765.81 58.42 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -49309,7 +49329,7 @@
 		(dnp no)
 		(uuid "1b1b875a-5439-4c32-819b-9a309b26c969")
 		(property "Reference" "C23"
-			(at 760.73 58.0389 0)
+			(at 762 58.0389 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49320,7 +49340,7 @@
 			)
 		)
 		(property "Value" "2.2uF 50V"
-			(at 760.73 60.5789 0)
+			(at 762 60.5789 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49331,7 +49351,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
-			(at 765.5052 54.61 0)
+			(at 766.7752 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49342,7 +49362,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 764.54 58.42 0)
+			(at 765.81 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49353,7 +49373,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 764.54 58.42 0)
+			(at 765.81 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60495,7 +60515,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:B1215S-1WR3_C7500916")
-		(at 792.48 55.88 0)
+		(at 793.75 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -60506,7 +60526,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a88d3f3-2d0d-4b05-b626-6aeda7fc8d5d")
 		(property "Reference" "U14"
-			(at 801.37 54.6099 0)
+			(at 802.64 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -60517,7 +60537,7 @@
 			)
 		)
 		(property "Value" "B1215S-1WR2"
-			(at 801.37 57.1499 0)
+			(at 802.64 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -60528,7 +60548,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:PWRM-TH_YLPTEC_BXXXXS-1WR3"
-			(at 792.48 67.31 0)
+			(at 793.75 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60539,7 +60559,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7500916.pdf"
-			(at 792.48 69.85 0)
+			(at 793.75 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60550,7 +60570,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 792.48 55.88 0)
+			(at 793.75 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60561,7 +60581,7 @@
 			)
 		)
 		(property "Manufacturer" "EVISUN(易成)"
-			(at 792.48 72.39 0)
+			(at 793.75 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60572,7 +60592,7 @@
 			)
 		)
 		(property "MPN" "B1215S-1WR3"
-			(at 792.48 74.93 0)
+			(at 793.75 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60583,7 +60603,7 @@
 			)
 		)
 		(property "LCSC Part" "C7500916"
-			(at 792.48 77.47 0)
+			(at 793.75 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84000,7 +84020,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:MUR1560_C46614273")
-		(at 707.39 199.39 0)
+		(at 707.39 198.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -84011,7 +84031,7 @@
 		(fields_autoplaced yes)
 		(uuid "8825e6d3-5053-4804-a459-51ac71466820")
 		(property "Reference" "D1"
-			(at 707.39 193.04 0)
+			(at 707.39 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -84020,8 +84040,8 @@
 				)
 			)
 		)
-		(property "Value" "MUR1560"
-			(at 707.39 195.58 0)
+		(property "Value" "RHRG8060"
+			(at 707.39 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -84030,8 +84050,8 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:TO-220AC-2_L10.0-W4.5-P5.08-T"
-			(at 707.39 207.01 0)
+		(property "Footprint" "Package_TO_SOT_THT:TO-247-2_Vertical"
+			(at 707.39 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84041,8 +84061,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C46614273.pdf"
-			(at 707.39 209.55 0)
+		(property "Datasheet" ""
+			(at 707.39 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84053,7 +84073,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 707.39 199.39 0)
+			(at 707.39 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84063,8 +84083,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SEP(威旺)"
-			(at 707.39 212.09 0)
+		(property "Manufacturer" ""
+			(at 707.39 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84074,19 +84094,8 @@
 				)
 			)
 		)
-		(property "MPN" "MUR1560"
-			(at 707.39 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C46614273"
-			(at 707.39 217.17 0)
+		(property "MPN" "RHRG8060"
+			(at 707.39 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84839,7 +84848,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 779.78 43.18 0)
+		(at 781.05 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -84850,7 +84859,7 @@
 		(fields_autoplaced yes)
 		(uuid "89eb63af-eb53-4fdb-99bb-e3745a149597")
 		(property "Reference" "#PWR0107"
-			(at 779.78 49.53 0)
+			(at 781.05 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84861,7 +84870,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 779.78 48.26 0)
+			(at 781.05 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -84871,7 +84880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 779.78 43.18 0)
+			(at 781.05 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84882,7 +84891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 779.78 43.18 0)
+			(at 781.05 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84893,7 +84902,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 779.78 43.18 0)
+			(at 781.05 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99697,7 +99706,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 768.35 49.53 180)
+		(at 769.62 49.53 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -99708,7 +99717,7 @@
 		(fields_autoplaced yes)
 		(uuid "bd9178b7-c551-4bbe-b7cc-9e5788aeb8b3")
 		(property "Reference" "C22"
-			(at 772.16 49.1489 0)
+			(at 773.43 49.1489 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -99719,7 +99728,7 @@
 			)
 		)
 		(property "Value" "2.2uF 50V"
-			(at 772.16 51.6889 0)
+			(at 773.43 51.6889 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -99730,7 +99739,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
-			(at 767.3848 45.72 0)
+			(at 768.6548 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99741,7 +99750,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 768.35 49.53 0)
+			(at 769.62 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99752,7 +99761,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 768.35 49.53 0)
+			(at 769.62 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104609,7 +104618,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:MUR1560_C46614273")
-		(at 707.39 213.36 0)
+		(at 707.39 215.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -104620,16 +104629,6 @@
 		(fields_autoplaced yes)
 		(uuid "cbb9e9e3-fc40-4dca-ab6b-211cc4bc55a2")
 		(property "Reference" "D2"
-			(at 707.39 207.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MUR1560"
 			(at 707.39 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104639,9 +104638,8 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:TO-220AC-2_L10.0-W4.5-P5.08-T"
-			(at 707.39 220.98 0)
-			(hide yes)
+		(property "Value" "RHRG8060"
+			(at 707.39 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -104650,7 +104648,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C46614273.pdf"
+		(property "Footprint" "Package_TO_SOT_THT:TO-247-2_Vertical"
 			(at 707.39 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -104661,18 +104659,7 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 707.39 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SEP(威旺)"
+		(property "Datasheet" ""
 			(at 707.39 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -104683,8 +104670,8 @@
 				)
 			)
 		)
-		(property "MPN" "MUR1560"
-			(at 707.39 228.6 0)
+		(property "Description" ""
+			(at 707.39 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104694,7 +104681,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C46614273"
+		(property "MPN" "RHRG8060"
 			(at 707.39 231.14 0)
 			(hide yes)
 			(show_name no)
